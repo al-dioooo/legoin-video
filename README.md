@@ -8,7 +8,21 @@ The video runs about 90 seconds at 1920×1080 (16:9), with a Bahasa Indonesia vo
 
 - **Phase 1:** storyboard and real UI captures, in `storyboard/`.
 - **Phase 2:** storyboard frames from image generation.
-- **Later:** the video itself, built with [Remotion](https://www.remotion.dev/).
+- **Phase 3:** the video itself, built with [Remotion](https://www.remotion.dev/) in `src/`.
+
+## Develop
+
+Needs Node 24 and pnpm. Remotion downloads its own headless Chrome on first use; the fonts come from Google Fonts.
+
+```sh
+pnpm install --frozen-lockfile
+pnpm studio   # preview and scrub the LegoinDemo composition
+pnpm check    # typecheck, and check src/timeline.ts against the storyboard
+pnpm bundle   # build the Remotion bundle into build/bundle
+```
+
+- `src/timeline.ts` holds each scene's timing, type, on-screen text and VO line, mirrored from `storyboard/STORYBOARD.md`. Change both together; `pnpm check:timeline` fails if they drift.
+- `src/tokens.ts` holds the design tokens from legoin-web `DESIGN.md`: colors, outlines, hard shadows and motion.
 
 ## Related repositories
 
