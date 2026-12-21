@@ -1,7 +1,8 @@
 # Legoin demo video: storyboard
 
 - **Length:** 1:30, 16:9, 1920×1080, Bahasa Indonesia voiceover
-- **Status:** draft for review (phase 1). Frames come from image generation in phase 2; the video is built with Remotion later.
+- **Status:** phase 2 draft for review. Scenes 8 and 9 use fallback builds until the live recapture. Remotion comes later.
+- **Contact sheet:** [PDF](contact-sheet.pdf) · [PNG](contact-sheet.png) · [Full-size frames](frames/). From the repo root, run `pnpm install --frozen-lockfile` then `pnpm sheet` with Chrome in the Playwright cache (`pnpm exec playwright install chromium` if needed). This reads the scene table and numbered frames offline, without calling the app or an image model.
 - **Captures:** `captures/`, from the real app against a local legoin-api. How to make them again: [`capture/README.md`](capture/README.md).
 
 ## Narrative arc
@@ -77,7 +78,20 @@ Pronunciation: "YOLO11n" as *yolo sebelas en*, "MobileNetV3" as *mobile-net vi t
 
 ## Frame prompts (phase 2)
 
-Prompts for one 16:9 storyboard frame per scene, 1920×1080. Text drawn on an image stays short and in Bahasa Indonesia.
+The **1920×1080 PNGs** combine generated illustrations with original screenshot crops. `generate_image` received `aspect_ratio: 16:9` and `image_size: 1536x1024`. The returned art was 3:2. For the wide cut, the paper was extended on scenes 2–3 and cropped vertically elsewhere. The UI was composited directly from the PNGs, not regenerated. The logo follows legoin-web's `LogoMark`. Titles, tags, frames, arrows and rings were added separately, including the replacement labels on 8–9.
+ 
+### Generation record
+
+The exact `subject` for each scene is the following four lines, in order. Omit line 1 for mograph. Use the literal Markdown source of each quoted brief below, without its leading `> `. The Image numbers also specify the ordered `input` array, relative to `captures/`. All inputs were under 35 MiB and sent at original size.
+
+1. The scene's `Image 1: …` line below.
+2. `Legoin, ballers-addict print design. Landscape 16:9 safe composition centered vertically, with spare background above and below for the crop from 1536×1024 to 1536×864. Warm #fbf8f1 paper with a delicate grid of tiny #05131d ink stud rings at 9% opacity, flat gouache fills, crisp 3px #05131d outlines, solid offset ink shadows down-right, no blur. Use #f2cd37 yellow and #c91a09 red. No gradients, no branding stamped on studs. Text must be sharp, legible, correctly spelled.`
+3. `Final composition brief: ` followed by the scene's quoted brief.
+4. `Your layer only (takes precedence over the brief): ` followed by the shared capture instruction below (UI-real and hybrid only), then the scene's **Layer** text. Separate the sentences with a single space.
+
+Shared capture instruction: `These are locked foreground captures, for palette and subject reference only. Render just the illustrated backing layer for this composition. Leave the middle free for exact screenshots. NO screenshot, photo, UI, frame, browser, lettering, tags or words in your layer; those will be overlaid in post from the original PNGs. Restrict decoration to outer 18% side margins.`
+
+Each scene used one successful generation call. Two initial CLI launches (1 and 2) failed without returning art. Scene 11 returned three variants in one call; the third kept the corner shadows clear of the credit band.
 
 **For every frame that uses a capture:** use the named PNG(s) from `storyboard/captures/` as input images. Keep the real UI pixels and text exactly as they are: don't redraw, retype, translate, restyle or "clean up" anything inside the captured UI. Edits go around and on top of it: framing, crops, callouts, rings and overlays.
 
@@ -92,45 +106,111 @@ Prompts for one 16:9 storyboard frame per scene, 1920×1080. Text drawn on an im
 
 ### Scene 1: mograph
 
+[01-pertanyaan.png](frames/01-pertanyaan.png) · `gpt-image-2-codex` · 1536×1024 · medium · no inputs
+
+**Layer:** Draw the brick pile and the large central yellow question-mark sticker only. Group the bricks into a dynamic heap slightly right of center, top left quiet for headline. Leave 15% clear padding above and below the heap. No letters, headline or type panel: headline will be set separately in Dela Gothic One. Only punctuation is the central question mark.
+
 > 16:9 flat illustration, top-down view. Warm paper background #fbf8f1 with a faint grid of stud rings in ink #05131d at low opacity. In the center, a messy pile of about 25 loose LEGO-style bricks of different sizes (2×4, 2×2, 1×2, 1×4, slopes, plates) in red #c91a09, blue #0055bf, yellow #f2cd37, green #237841, black #05131d, white, light gray #a0a5a9, orange #fe8a18 and brown #582a12, each drawn with a 2.5 px ink outline and a hard ink shadow offset down-right with no blur. Over the pile, a die-cut yellow #f2cd37 sticker tilted −3°, ink outline and hard shadow, with a big ink question mark. Top left, a sticker headline in Dela Gothic One, ink on yellow: "Mau rakit apa?". Light film grain over the paper only. Comic, playful, clean, no gradients, no LEGO logo.
 
 ### Scene 2: hybrid
+
+[02-legoin.png](frames/02-legoin.png) · `gpt-image-2-codex` · 1536×1024 · medium
+
+`Image 1: 01-home.png`
+
+**Layer:** A little avalanche of big bright isometric loose yellow, blue, red and green toy bricks spilling in along the extreme LEFT edge, as if swept out of frame. Keep the remaining 80% blank stud paper.
 
 > Input: `01-home.png`. Place the capture, unchanged, inside a minimal light browser window with an ink #05131d 2.5 px outline, rounded 22 px corners and a hard 8 px ink shadow, scaled to about 80% of the frame width and centered slightly right. Behind it, paper #fbf8f1 with faint stud rings. On the left edge, the brick pile from scene 1 sliding out of frame, cut off. Above the window's top-left corner, the Legoin logo (a yellow #f2cd37 2×2 brick in ink line art inside a scanner frame, wordmark "Legoin" in Dela Gothic One) on a white sticker tilted −2°. Keep every pixel and word of the captured page unchanged.
 
 ### Scene 3: UI-real
 
+[03-foto.png](frames/03-foto.png) · `gpt-image-2-codex` · 1536×1024 · low
+
+`Image 1: 02-login.png; Image 2: 03-scan-start.png`
+
+**Layer:** At the extreme bottom left, draw a little isometric yellow pocket camera sticker with one big black lens and red shutter button. Top right, graphic ink flash rays beside a yellow four-point glint.
+
 > Inputs: `02-login.png` and `03-scan-start.png`. Split the frame: on the left 45%, `02-login.png` cropped to the log-in card, framed with an ink #05131d 2.5 px outline and a hard 5 px ink shadow, tilted −1°; on the right 55%, `03-scan-start.png` in a browser frame, overlapping the first by a little. Draw a yellow #f2cd37 highlight ring (3 px ink outline around it) on the **Masuk** button in the log-in card, and a small ink arrow from it to the second capture. Top left, a JetBrains Mono uppercase label on a yellow sticker: "1 · FOTO". Paper #fbf8f1 background with stud rings. Keep the UI pixels and text unchanged.
 
 ### Scene 4: UI-real
+
+[04-pindai.png](frames/04-pindai.png) · `gpt-image-2-codex` · 1536×1024 · medium
+
+`Image 1: 04-scan-photo.png; Image 2: 05-scan-progress.png`
+
+**Layer:** Draw a broad curving trail of tiny yellow halftone dots like the wake of a scanner sweep from bottom left to upper right. At right edge, an iconic scanner with a yellow toy brick inside four bold viewfinder corners and three short motion strokes.
 
 > Inputs: `04-scan-photo.png` and `05-scan-progress.png`. Main image: `05-scan-progress.png`, zoom-cropped to the scanning card (the photo with lit yellow studs, the heading "Memindai kepinganmu", the three stages and the timer), filling about 75% of the frame in a browser frame with an ink outline and hard shadow. Inset at the bottom left, about 25% wide: `04-scan-photo.png` cropped to the photo and the red **Pindai kepingan** button, with a yellow #f2cd37 ring around the button and an ink arrow to the main image. Add a thin yellow motion streak across the photo to suggest the sweeping beam, outside the UI text. Keep the UI pixels and text unchanged.
 
 ### Scene 5: hybrid
 
+[05-deteksi.png](frames/05-deteksi.png) · `gpt-image-2-codex` · 1536×1024 · low
+
+`Image 1: 06-results.png; Image 2: 06-results-full.png`
+
+**Layer:** Left and right edges only: a few scattered small overhead red, blue and yellow block bricks inside loose black tracking corners with dashed ink paths.
+
 > Input: `06-results.png` (`06-results-full.png` if more height is needed). Zoom-crop to the photo with its detection boxes, the "Kepinganmu" sticker, "29 kepingan" and the start of the inventory, filling the upper 75% of the frame in a browser frame with an ink outline and a hard 5 px shadow. Below it, a mograph strip on paper #fbf8f1: three white cards with ink outlines and hard shadows, joined by ink arrows, labelled in Dela Gothic One "YOLO11n", "MobileNetV3", "K-Means", each with a one-word DM Sans caption below: "temukan", "kenali", "warna". Beside the photo, two die-cut stickers tilted ±2°: yellow #f2cd37 "mAP@50 0,992" and white "29 kepingan", both in JetBrains Mono with ink text. Keep the UI pixels and text unchanged.
 
 ### Scene 6: UI-real
+
+[06-inventori.png](frames/06-inventori.png) · `gpt-image-2-codex` · 1536×1024 · medium
+
+`Image 1: 07-results-piece.png; Image 2: 08-results-inventory.png`
+
+**Layer:** On the far left, a dark blue studded toy brick under a big yellow-handled magnifying glass, as a single die-cut comic sticker. A few tiny ink sparks. Right empty.
 
 > Inputs: `07-results-piece.png` and `08-results-inventory.png`. Main image: `07-results-piece.png` zoom-cropped to the right half (the "Kepingan terpilih" panel with "Brick 1×2", "Keyakinan 78%", and the "Perbaiki kepingan ini" form), large, in an ink-outlined frame with a hard shadow. Add a yellow #f2cd37 highlight ring around the "Perbaiki kepingan ini" form and a small yellow sticker "Perlu dicek" pointing at the "23 kepingan perlu dicek" badge. Smaller, overlapping at the bottom left: `08-results-inventory.png` cropped to the inventory grid. Paper #fbf8f1 background with stud rings. Keep the UI pixels and text unchanged.
 
 ### Scene 7: UI-real
 
+[07-tema.png](frames/07-tema.png) · `gpt-image-2-codex` · 1536×1024 · medium
+
+`Image 1: 09-ideas-theme.png`
+
+**Layer:** At the far left margin, draw one plucky tiny red toy racing car built from rectangular bricks, black wheels, yellow headlight, zooming up-right with ink speed trails. Right edge: two tiny checkered racing flags.
+
 > Input: `09-ideas-theme.png`. Zoom-crop to the "Mau merakit apa?" heading, the four theme cards and the **Lihat ide** button, scaled to fill about 80% of the frame in a browser frame with an ink outline and a hard 5 px shadow. Draw a yellow #f2cd37 ring with an ink outline around the **Kendaraan** card and an ink hand-drawn cursor arrow on it. Top right, a JetBrains Mono label on a yellow sticker: "3 · IDE". Keep the UI pixels and text unchanged.
 
 ### Scene 8: hybrid
+
+[08-ide.png](frames/08-ide.png) · `gpt-image-2-codex` · 1536×1024 · low
+
+**Will be replaced:** these are fallback cards, not the output of the AI flow shown in the diagram. Replace the filmstrip and cards after the approved live recapture.
+
+`Image 1: 10-ideas-building.png; Image 2: 11-ideas-first.png; Image 3: 12-ideas-ready.png`
+
+**Layer:** At top right a die-cut isometric illustration of two colorful toy bricks about to snap together, alignment marks and ink action lines between them. Left and bottom clear.
 
 > Inputs: `10-ideas-building.png`, `11-ideas-first.png`, `12-ideas-ready.png`. Main image: `12-ideas-ready.png` zoom-cropped to the three idea cards with their rendered builds, filling the upper 70% of the frame in a browser frame. Along the bottom, two small crops side by side as a "before" filmstrip: the three dashed placeholders from `10-ideas-building.png`, then the first card with two placeholders from `11-ideas-first.png`, joined by ink arrows to the main image. Top right, a small mograph diagram on paper #fbf8f1: a photo icon plus a brick icon, an arrow to a white card "Claude", an arrow to a yellow #f2cd37 sticker "Dicek BrickLayer", all ink-outlined with hard shadows. Keep the UI pixels and text unchanged.
 
 ### Scene 9: UI-real
 
+[09-roket.png](frames/09-roket.png) · `gpt-image-2-codex` · 1536×1024 · low
+
+**Will be replaced:** Roket is a library model. Replace the desktop detail, missing-parts summary and phone preview together after the approved live recapture.
+
+`Image 1: 13-idea-detail.png; Image 2: 14-idea-missing.png; Image 3: m03-phone-idea.png`
+
+**Layer:** On the extreme left a small die-cut red and white brick rocket with yellow paper flames, flying upwards with a swirly ink dotted trajectory. Right edge two tiny yellow glints.
+
 > Inputs: `13-idea-detail.png`, `14-idea-missing.png`, `m03-phone-idea.png`. Left 65%: `13-idea-detail.png` in a browser frame with an ink outline and hard shadow, zoom-cropped to the title, steps and the rendered build. Draw a yellow #f2cd37 ring around the **Unduh model 3D (.ldr)** button. Right 35%: `m03-phone-idea.png` in a simple black phone frame (rounded, thin bezel, ink outline, hard shadow), overlapping the browser by a stud or two. Small inset at the bottom left: `14-idea-missing.png` cropped to the "Yang masih kurang" card. Paper #fbf8f1 background with stud rings. Keep the UI pixels and text unchanged.
 
 ### Scene 10: UI-real
 
+[10-riwayat.png](frames/10-riwayat.png) · `gpt-image-2-codex` · 1536×1024 · medium
+
+`Image 1: 15-history.png`
+
+**Layer:** At extreme right a small chunky yellow open file folder with a pair of illustrated instant photos of red and blue bricks peeking out, ink motion lines. A single dotted looping trail near left margin.
+
 > Input: `15-history.png`. Zoom-crop to the "Riwayat pindai" sticker heading, "3 hasil pindai" and the scan cards, filling about 80% of the frame in a browser frame with an ink outline and a hard 5 px shadow, tilted 1°. Add a yellow #f2cd37 highlight ring around the first scan card and a small white sticker "Tersimpan di akunmu" in DM Sans. Paper #fbf8f1 background with stud rings. Keep the UI pixels and text unchanged.
 
 ### Scene 11: mograph
+
+[11-penutup.png](frames/11-penutup.png) · `gpt-image-2-codex` · 1536×1024 · medium · no inputs
+
+**Layer:** Draw the printed background and corner brick arrangements ONLY. Four lively diagonal groups of two or three neatly drawn loose isometric toy bricks in red #c91a09, blue #0055bf, yellow #f2cd37 and green #237841, short ink motion lines. Leave all bricks and hard shadows fully visible, between 15% and 82% height. Entire center must stay clean cream stud paper. No letters or marks or bands: type, tape and logo to be composited separately.
 
 > 16:9 end card. Warm paper background #fbf8f1 with faint ink stud rings and light film grain. Center: the Legoin logo, a yellow #f2cd37 2×2 brick in ink #05131d line art inside a scanner frame, with the wordmark "Legoin" in Dela Gothic One, large. Below it, the tagline in Dela Gothic One, ink: "Rakit dari kepingan yang kamu punya.", with the word "kepingan" on a yellow sticker tilted −2° with an ink outline and hard shadow. Across the bottom, an ink #05131d marquee tape band with white JetBrains Mono uppercase text: "KELOMPOK 5 · VISUAL KOMPUTER CERDAS · SV IPB UNIVERSITY". A few loose bricks in brick colors scattered at the corners, ink-outlined with hard shadows. No LEGO logo; no red together with yellow in the logo.
 
@@ -163,4 +243,4 @@ Desktop captures are 3840×2160 (1920×1080 at 2×); phone captures are 1170×25
 
 ### Known gap in these captures
 
-The captures of scenes 8 and 9 (`10`–`14`, `m02`, `m03`) show the app's fallback ideas, not builds Claude made from this scan. The local API's Anthropic key was rejected (401), so every slot fell back to a checked library build (Roket, Gokar, Truk pengantar), with its picture and some missing parts. The screens, placeholders and layout are the real ones. Once the key works, `CAPTURE_LIVE=1 pnpm capture` replaces them with a scan whose ideas Claude built; the VO already describes that behavior.
+Scenes 8 and 9 use real UI with checked library builds (Roket, Gokar, Truk pengantar). The VO describes the intended live flow. Wait for explicit approval before running `CAPTURE_LIVE=1 pnpm capture`. Confirm generated builds before replacing the frames, match the titles in scene 10's history, remove the replacement notes and rebuild both sheets.
