@@ -7,7 +7,8 @@ import { camera, clickIn, framing, press, progress } from "../motion";
 import { duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const BROWSER = { left: 335, top: 96, width: 1250 };
+/** Ends above the subtitle band. */
+const BROWSER = { left: 430, top: 70, width: 1060 };
 const ASPECT = 1.4;
 /** Framings on the pages' gutters: below the header, above the footer. */
 const LOGIN = { x: 484, y: 90, w: 952, h: 680 };

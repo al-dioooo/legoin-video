@@ -15,7 +15,8 @@ import { useWordCue } from "../vo/Voiceover";
 const SELECTED = { x: 380, y: 100, w: 1160, h: 700 };
 const INVENTORY = { x: 375, y: 595, w: 1173, h: 708 };
 const ASPECT = SELECTED.w / SELECTED.h;
-const BROWSER = { left: 310, top: 70, width: 1300 };
+/** Ends above the subtitle band. */
+const BROWSER = { left: 310, top: 50, width: 1300 };
 const R = ui.results;
 /** The selected-piece panel with its hard shadow. */
 const PANEL = { x: R.panel.x - 2, y: R.panel.y - 2, w: R.panel.w + 12, h: R.panel.h + 12 };

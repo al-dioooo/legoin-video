@@ -9,7 +9,8 @@ import { color, duration, ease, outline, shadowOffset } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 import { Pile } from "./Pile";
 
-const BROWSER = { left: 250, top: 120, width: 1500 };
+/** Ends above the subtitle band, even at the end of the push-in. */
+const BROWSER = { left: 300, top: 56, width: 1320 };
 /** The whole hero, from the page top to the gutter above "Cara kerjanya". */
 const HERO = { x: 209, y: 0, w: 1502, h: 860 };
 const ASPECT = HERO.w / HERO.h;
@@ -31,8 +32,8 @@ export const Scene02: React.FC = () => {
   const slide = spring({ frame: frame - moveAt, fps: FPS, config: { damping: 15, stiffness: 120, mass: 0.8 } });
 
   // The logo travels from the middle of the frame onto a sticker over the browser's corner.
-  const logoX = interpolate(move, [0, 1], [960, 330]);
-  const logoY = interpolate(move, [0, 1], [520, 108]);
+  const logoX = interpolate(move, [0, 1], [960, 360]);
+  const logoY = interpolate(move, [0, 1], [520, 92]);
   const logoScale = interpolate(move, [0, 1], [1, 0.4]);
 
   // The push-in scales the whole window, so the framing never crops the hero's text.
@@ -46,7 +47,7 @@ export const Scene02: React.FC = () => {
         view={camera(frame, [[0, framing(HERO)]], ASPECT)}
         width={BROWSER.width}
         style={{
-          left: BROWSER.left + (1 - slide) * 1500,
+          left: BROWSER.left + (1 - slide) * 1600,
           top: BROWSER.top,
           opacity: frame >= moveAt ? 1 : 0,
           transform: `scale(${pushIn})`,

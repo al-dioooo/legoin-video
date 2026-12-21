@@ -1,0 +1,148 @@
+1
+00:00:00,400 --> 00:00:03,200
+Kepingan LEGO dari banyak set,
+campur jadi satu.
+
+2
+00:00:04,067 --> 00:00:05,833
+Mau merakit apa, ya?
+
+3
+00:00:06,667 --> 00:00:08,767
+Bingung mulainya dari mana.
+
+4
+00:00:09,400 --> 00:00:11,067
+Kenalin, Legoin.
+
+5
+00:00:11,900 --> 00:00:14,967
+Cukup satu foto,
+Legoin mengenali kepinganmu,
+
+6
+00:00:14,967 --> 00:00:17,167
+lalu memberi tiga ide rakitan.
+
+7
+00:00:17,900 --> 00:00:19,200
+Masuk dulu ke akunmu.
+
+8
+00:00:20,033 --> 00:00:25,067
+Lalu sebar kepingan di meja polos,
+saling berjauhan, dan foto dari atas.
+
+9
+00:00:25,900 --> 00:00:28,333
+Unggah fotonya, tekan Pindai kepingan.
+
+10
+00:00:29,167 --> 00:00:31,967
+Legoin mencari kepingan,
+mengenali jenis part,
+
+11
+00:00:31,967 --> 00:00:33,833
+lalu membaca warnanya.
+
+12
+00:00:34,900 --> 00:00:36,667
+Di balik layar ada tiga tahap.
+
+13
+00:00:37,533 --> 00:00:42,200
+YOLO11n menemukan tiap kepingan,
+MobileNetV3 mengenali jenis part-nya,
+
+14
+00:00:42,200 --> 00:00:43,867
+dan K-Means membaca warnanya.
+
+15
+00:00:44,700 --> 00:00:45,833
+Di foto ini,
+
+16
+00:00:45,833 --> 00:00:48,567
+Legoin menemukan
+dua puluh sembilan kepingan.
+
+17
+00:00:49,400 --> 00:00:51,900
+Kepingan yang belum meyakinkan
+ditandai perlu dicek.
+
+18
+00:00:52,733 --> 00:00:55,733
+Tinggal pilih,
+perbaiki jenis atau warnanya,
+
+19
+00:00:55,733 --> 00:00:58,167
+dan inventorimu ikut diperbarui.
+
+20
+00:00:58,900 --> 00:01:00,000
+Mau merakit apa?
+
+21
+00:01:00,833 --> 00:01:07,867
+Pilih temanya: kendaraan, hewan, bangunan,
+atau kejutan, satu ide dari tiap tema.
+
+22
+00:01:08,900 --> 00:01:12,667
+Claude lalu merakit tiga ide,
+langsung dari foto dan kepinganmu sendiri.
+
+23
+00:01:13,533 --> 00:01:17,333
+Kartunya muncul satu per satu,
+dan tiap rakitan dicek BrickLayer:
+
+24
+00:01:17,333 --> 00:01:19,733
+tak ada yang melayang atau bertabrakan.
+
+25
+00:01:20,900 --> 00:01:22,133
+Kita pilih truk ini.
+
+26
+00:01:22,967 --> 00:01:25,167
+Ada gambar 3D dan enam langkah merakit.
+
+27
+00:01:26,000 --> 00:01:27,833
+Enam belas kepingannya sudah lengkap.
+
+28
+00:01:28,667 --> 00:01:31,000
+Modelnya juga bisa kamu unduh.
+
+29
+00:01:31,900 --> 00:01:34,667
+Semua hasil pindai
+dan idemu tersimpan di akunmu,
+
+30
+00:01:34,667 --> 00:01:37,000
+bisa dibuka dari perangkat mana pun.
+
+31
+00:01:37,900 --> 00:01:38,900
+Legoin.
+
+32
+00:01:39,567 --> 00:01:41,433
+Rakit dari kepingan yang kamu punya.
+
+33
+00:01:42,300 --> 00:01:45,533
+Dibuat oleh Kelompok Lima,
+Visual Komputer Cerdas,
+
+34
+00:01:45,533 --> 00:01:48,100
+Sekolah Vokasi IPB University.

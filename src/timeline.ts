@@ -22,11 +22,17 @@ export type Scene = {
   readonly onScreen: readonly string[];
   /** The VO line exactly as written in the storyboard. */
   readonly vo: string;
-  /** What the TTS voice is given: the VO line with the storyboard's pronunciations spelled out. */
-  readonly spoken: string;
   /** Seconds into the scene where the VO clip starts. */
   readonly voOffset: number;
+  /**
+   * Where the burned-in subtitles sit: the bottom band inside the title-safe area, `lift`
+   * px higher where the scene needs it, or the top band. Each scene's layout keeps its
+   * demonstrated UI and stickers clear of that band.
+   */
+  readonly subtitles: SubtitlePlacement;
 };
+
+export type SubtitlePlacement = { readonly band: "bottom" | "top"; readonly lift?: number };
 
 export const scenes = [
   {
@@ -37,9 +43,8 @@ export const scenes = [
     type: "mograph",
     onScreen: ["Mau rakit apa?"],
     vo: "Kepingan LEGO dari banyak set, campur jadi satu. Mau merakit apa, ya? Bingung mulainya dari mana.",
-    spoken:
-      "Kepingan LEGO dari banyak set, campur jadi satu. Mau merakit apa, ya? Bingung mulainya dari mana.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 2,
@@ -49,9 +54,8 @@ export const scenes = [
     type: "hybrid",
     onScreen: ["Legoin"],
     vo: "Kenalin, Legoin. Cukup satu foto, Legoin mengenali kepinganmu, lalu memberi tiga ide rakitan.",
-    spoken:
-      "Kenalin, Legoin. Cukup satu foto, Legoin mengenali kepinganmu, lalu memberi tiga ide rakitan.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 3,
@@ -61,9 +65,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["1 · Foto"],
     vo: "Masuk dulu ke akunmu. Lalu sebar kepingan di meja polos, saling berjauhan, dan foto dari atas.",
-    spoken:
-      "Masuk dulu ke akunmu. Lalu sebar kepingan di meja polos, saling berjauhan, dan foto dari atas.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 4,
@@ -73,9 +76,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["Memindai…"],
     vo: "Unggah fotonya, tekan Pindai kepingan. Legoin mencari kepingan, mengenali jenis part, lalu membaca warnanya.",
-    spoken:
-      "Unggah fotonya, tekan Pindai kepingan. Legoin mencari kepingan, mengenali jenis part, lalu membaca warnanya.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 5,
@@ -85,9 +87,8 @@ export const scenes = [
     type: "hybrid",
     onScreen: ["YOLO11n → MobileNetV3 → K-Means", "mAP@50 0,992", "29 kepingan"],
     vo: "Di balik layar ada tiga tahap. YOLO11n menemukan tiap kepingan, MobileNetV3 mengenali jenis part-nya, dan K-Means membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
-    spoken:
-      "Di balik layar ada tiga tahap. Yolo sebelas en menemukan tiap kepingan, Mobile-net vi tiga mengenali jenis part-nya, dan Kei-mins membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 6,
@@ -97,9 +98,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["Perlu dicek"],
     vo: "Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui.",
-    spoken:
-      "Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 7,
@@ -109,9 +109,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["3 · Ide"],
     vo: "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
-    spoken:
-      "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 8,
@@ -121,9 +120,8 @@ export const scenes = [
     type: "hybrid",
     onScreen: ["Dirakit dari kepinganmu", "Dicek BrickLayer"],
     vo: "Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan.",
-    spoken:
-      "Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 9,
@@ -133,9 +131,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["Unduh model 3D (.ldr)"],
     vo: "Kita pilih truk ini. Ada gambar 3D dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh.",
-    spoken:
-      "Kita pilih truk ini. Ada gambar tri-di dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 10,
@@ -145,9 +142,8 @@ export const scenes = [
     type: "UI-real",
     onScreen: ["Riwayat pindai"],
     vo: "Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun.",
-    spoken:
-      "Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
   {
     id: 11,
@@ -160,9 +156,8 @@ export const scenes = [
       "Kelompok 5 · Visual Komputer Cerdas · SV IPB University",
     ],
     vo: "Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University.",
-    spoken:
-      "Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University.",
     voOffset: 0.3,
+    subtitles: { band: "bottom" },
   },
 ] as const satisfies readonly Scene[];
 

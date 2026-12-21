@@ -11,6 +11,7 @@
 import { spawn, spawnSync } from "node:child_process";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { clipName, scenes } from "../src/timeline.ts";
+import { toSpoken } from "../src/subtitles/pronunciations.ts";
 import { TTS_RATES, TTS_VOICES, VO_TAIL } from "../src/vo/sources.ts";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -45,7 +46,7 @@ const makeClip = async (source, scene) => {
   const budget = Number((scene.duration - scene.voOffset - VO_TAIL).toFixed(2));
   let entry;
   for (const rate of TTS_RATES) {
-    await speak(TTS_VOICES[source], rate, scene.spoken, stem);
+    await speak(TTS_VOICES[source], rate, toSpoken(scene.vo), stem);
     const { words } = JSON.parse(readFileSync(`${root}${stem}.words.json`, "utf8"));
     const speech = words.at(-1).end;
     entry = { file: `vo/${source}/${clip}.mp3`, rate, duration: measure(`${stem}.mp3`), speech, budget, words };

@@ -39,7 +39,7 @@ export const Scene01: React.FC = () => {
         style={{
           position: "absolute",
           left: 1130,
-          top: 590,
+          top: 540,
           width: 0,
           height: 0,
           opacity: question.opacity * (frame > durationInFrames - 8 ? exit.opacity : 1),

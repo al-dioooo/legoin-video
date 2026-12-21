@@ -137,7 +137,8 @@ export const Scene08: React.FC = () => {
         width={72}
         height={60}
       />
-      <div style={{ position: "absolute", left: 110, top: 900, ...clickIn(frame, kepinganmu - 4, { drop: 36, rotate: -2 }) }}>
+      {/* Under the window, above the subtitle band. */}
+      <div style={{ position: "absolute", left: 110, top: 770, ...clickIn(frame, kepinganmu - 4, { drop: 36, rotate: -2 }) }}>
         <Sticker size={56} rotate={0}>
           Dirakit dari kepinganmu
         </Sticker>

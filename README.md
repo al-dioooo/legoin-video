@@ -47,6 +47,16 @@ The `voSource` prop (`VO_SOURCE` for the render scripts) picks the VO:
 
 Each clip starts 0.3 s into its scene. Recorded files start at the scene's first frame, since they carry 0.3 s of room tone. There's no music yet: `public/music/` and the `music` and `musicVolume` props are a muted slot.
 
+## Subtitles
+
+Bahasa Indonesia subtitles are burned in by default; `SUBTITLES=off` (or the `subtitles` prop) turns them off.
+
+- **Cues** come from `src/subtitles/cues.ts`: the storyboard's VO lines, timed by the Ardi TTS word boundaries. Each cue is at most 2 lines of 42 characters, broken between phrases, shows for at least a second and stays inside its scene. Back-to-back cues swap without a gap.
+- **Spellings:** the text uses the written spellings (YOLO11n, MobileNetV3, K-Means, 3D). `src/subtitles/pronunciations.ts` is the one table from those to what the TTS says, and `tts.mjs` builds the TTS text from it. `pnpm check:subs`, part of `pnpm check`, fails if a spoken word has no match there.
+- **Placement:** DM Sans 600 at 40 px, ink on a paper pill with a 2 px ink outline, bottom-centre inside the title-safe area. Each scene records its band in `src/timeline.ts` (`subtitles`), and its layout keeps the demonstrated UI and stickers above that band.
+- **Sidecars:** `pnpm subs` writes `out/legoin-demo.srt` and `.vtt` from the same cues and commits a copy to `review/subtitles.srt`.
+- **`VO_SOURCE=recorded`:** subtitles keep the Ardi timings, and the render logs a warning saying so, until the recording's own timings are measured.
+
 ## Render
 
 ```sh
