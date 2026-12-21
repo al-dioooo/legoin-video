@@ -1,0 +1,77 @@
+{
+ "voice": "id-ID-GadisNeural",
+ "rate": "+10%",
+ "text": "Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun.",
+ "words": [
+  {
+   "text": "Semua",
+   "start": 0.1,
+   "end": 0.566
+  },
+  {
+   "text": "hasil",
+   "start": 0.566,
+   "end": 0.895
+  },
+  {
+   "text": "pindai",
+   "start": 0.895,
+   "end": 1.305
+  },
+  {
+   "text": "dan",
+   "start": 1.305,
+   "end": 1.475
+  },
+  {
+   "text": "idemu",
+   "start": 1.475,
+   "end": 1.873
+  },
+  {
+   "text": "tersimpan",
+   "start": 1.873,
+   "end": 2.418
+  },
+  {
+   "text": "di",
+   "start": 2.418,
+   "end": 2.509
+  },
+  {
+   "text": "akunmu",
+   "start": 2.509,
+   "end": 3.18
+  },
+  {
+   "text": "bisa",
+   "start": 3.486,
+   "end": 3.759
+  },
+  {
+   "text": "dibuka",
+   "start": 3.759,
+   "end": 4.339
+  },
+  {
+   "text": "dari",
+   "start": 4.339,
+   "end": 4.566
+  },
+  {
+   "text": "perangkat",
+   "start": 4.566,
+   "end": 5.111
+  },
+  {
+   "text": "mana",
+   "start": 5.111,
+   "end": 5.418
+  },
+  {
+   "text": "pun",
+   "start": 5.418,
+   "end": 5.861
+  }
+ ]
+}

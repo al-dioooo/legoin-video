@@ -1,0 +1,162 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Di balik layar ada tiga tahap. Yolo sebelas en menemukan tiap kepingan, Mobile-net vi tiga mengenali jenis part-nya, dan Kei-mins membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
+ "words": [
+  {
+   "text": "Di",
+   "start": 0.1,
+   "end": 0.3
+  },
+  {
+   "text": "balik",
+   "start": 0.3,
+   "end": 0.55
+  },
+  {
+   "text": "layar",
+   "start": 0.55,
+   "end": 0.9
+  },
+  {
+   "text": "ada",
+   "start": 0.9,
+   "end": 1.113
+  },
+  {
+   "text": "tiga",
+   "start": 1.113,
+   "end": 1.363
+  },
+  {
+   "text": "tahap",
+   "start": 1.363,
+   "end": 1.875
+  },
+  {
+   "text": "Yolo",
+   "start": 2.725,
+   "end": 2.962
+  },
+  {
+   "text": "sebelas",
+   "start": 2.962,
+   "end": 3.325
+  },
+  {
+   "text": "en",
+   "start": 3.325,
+   "end": 3.5
+  },
+  {
+   "text": "menemukan",
+   "start": 3.5,
+   "end": 3.913
+  },
+  {
+   "text": "tiap",
+   "start": 3.913,
+   "end": 4.1
+  },
+  {
+   "text": "kepingan",
+   "start": 4.1,
+   "end": 4.675
+  },
+  {
+   "text": "Mobile-net",
+   "start": 4.963,
+   "end": 5.45
+  },
+  {
+   "text": "vi",
+   "start": 5.45,
+   "end": 5.675
+  },
+  {
+   "text": "tiga",
+   "start": 5.675,
+   "end": 5.975
+  },
+  {
+   "text": "mengenali",
+   "start": 5.975,
+   "end": 6.337
+  },
+  {
+   "text": "jenis",
+   "start": 6.338,
+   "end": 6.575
+  },
+  {
+   "text": "part-nya",
+   "start": 6.575,
+   "end": 7.175
+  },
+  {
+   "text": "dan",
+   "start": 7.412,
+   "end": 7.65
+  },
+  {
+   "text": "Kei-mins",
+   "start": 7.65,
+   "end": 8.05
+  },
+  {
+   "text": "membaca",
+   "start": 8.05,
+   "end": 8.4
+  },
+  {
+   "text": "warnanya",
+   "start": 8.4,
+   "end": 9.062
+  },
+  {
+   "text": "Di",
+   "start": 9.9,
+   "end": 10.062
+  },
+  {
+   "text": "foto",
+   "start": 10.062,
+   "end": 10.287
+  },
+  {
+   "text": "ini",
+   "start": 10.287,
+   "end": 10.737
+  },
+  {
+   "text": "Legoin",
+   "start": 11.037,
+   "end": 11.412
+  },
+  {
+   "text": "menemukan",
+   "start": 11.412,
+   "end": 11.875
+  },
+  {
+   "text": "dua",
+   "start": 11.875,
+   "end": 12.037
+  },
+  {
+   "text": "puluh",
+   "start": 12.037,
+   "end": 12.213
+  },
+  {
+   "text": "sembilan",
+   "start": 12.213,
+   "end": 12.562
+  },
+  {
+   "text": "kepingan",
+   "start": 12.562,
+   "end": 13.15
+  }
+ ]
+}

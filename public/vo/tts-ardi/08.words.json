@@ -1,0 +1,142 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan.",
+ "words": [
+  {
+   "text": "Claude",
+   "start": 0.113,
+   "end": 0.338
+  },
+  {
+   "text": "lalu",
+   "start": 0.338,
+   "end": 0.562
+  },
+  {
+   "text": "merakit",
+   "start": 0.562,
+   "end": 0.875
+  },
+  {
+   "text": "tiga",
+   "start": 0.875,
+   "end": 1.075
+  },
+  {
+   "text": "ide",
+   "start": 1.075,
+   "end": 1.538
+  },
+  {
+   "text": "langsung",
+   "start": 1.812,
+   "end": 2.188
+  },
+  {
+   "text": "dari",
+   "start": 2.188,
+   "end": 2.325
+  },
+  {
+   "text": "foto",
+   "start": 2.325,
+   "end": 2.675
+  },
+  {
+   "text": "dan",
+   "start": 2.675,
+   "end": 2.862
+  },
+  {
+   "text": "kepinganmu",
+   "start": 2.862,
+   "end": 3.3
+  },
+  {
+   "text": "sendiri",
+   "start": 3.3,
+   "end": 3.875
+  },
+  {
+   "text": "Kartunya",
+   "start": 4.725,
+   "end": 5.137
+  },
+  {
+   "text": "muncul",
+   "start": 5.138,
+   "end": 5.438
+  },
+  {
+   "text": "satu",
+   "start": 5.438,
+   "end": 5.65
+  },
+  {
+   "text": "per",
+   "start": 5.65,
+   "end": 5.763
+  },
+  {
+   "text": "satu",
+   "start": 5.763,
+   "end": 6.312
+  },
+  {
+   "text": "dan",
+   "start": 6.575,
+   "end": 6.788
+  },
+  {
+   "text": "tiap",
+   "start": 6.787,
+   "end": 6.962
+  },
+  {
+   "text": "rakitan",
+   "start": 6.963,
+   "end": 7.3
+  },
+  {
+   "text": "dicek",
+   "start": 7.3,
+   "end": 7.575
+  },
+  {
+   "text": "BrickLayer",
+   "start": 7.575,
+   "end": 8.275
+  },
+  {
+   "text": "tak",
+   "start": 8.525,
+   "end": 8.662
+  },
+  {
+   "text": "ada",
+   "start": 8.662,
+   "end": 8.85
+  },
+  {
+   "text": "yang",
+   "start": 8.85,
+   "end": 8.975
+  },
+  {
+   "text": "melayang",
+   "start": 8.975,
+   "end": 9.325
+  },
+  {
+   "text": "atau",
+   "start": 9.325,
+   "end": 9.537
+  },
+  {
+   "text": "bertabrakan",
+   "start": 9.537,
+   "end": 10.338
+  }
+ ]
+}

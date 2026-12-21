@@ -1,0 +1,77 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Unggah fotonya, tekan Pindai kepingan. Legoin mencari kepingan, mengenali jenis part, lalu membaca warnanya.",
+ "words": [
+  {
+   "text": "Unggah",
+   "start": 0.1,
+   "end": 0.387
+  },
+  {
+   "text": "fotonya",
+   "start": 0.388,
+   "end": 1.05
+  },
+  {
+   "text": "tekan",
+   "start": 1.312,
+   "end": 1.613
+  },
+  {
+   "text": "Pindai",
+   "start": 1.613,
+   "end": 1.913
+  },
+  {
+   "text": "kepingan",
+   "start": 1.913,
+   "end": 2.525
+  },
+  {
+   "text": "Legoin",
+   "start": 3.362,
+   "end": 3.75
+  },
+  {
+   "text": "mencari",
+   "start": 3.75,
+   "end": 4.037
+  },
+  {
+   "text": "kepingan",
+   "start": 4.037,
+   "end": 4.612
+  },
+  {
+   "text": "mengenali",
+   "start": 4.888,
+   "end": 5.3
+  },
+  {
+   "text": "jenis",
+   "start": 5.3,
+   "end": 5.575
+  },
+  {
+   "text": "part",
+   "start": 5.575,
+   "end": 5.925
+  },
+  {
+   "text": "lalu",
+   "start": 6.15,
+   "end": 6.4
+  },
+  {
+   "text": "membaca",
+   "start": 6.4,
+   "end": 6.763
+  },
+  {
+   "text": "warnanya",
+   "start": 6.763,
+   "end": 7.425
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Kenalin, Legoin. Cukup satu foto, Legoin mengenali kepinganmu, lalu memberi tiga ide rakitan.",
+ "words": [
+  {
+   "text": "Kenalin",
+   "start": 0.1,
+   "end": 0.75
+  },
+  {
+   "text": "Legoin",
+   "start": 1.025,
+   "end": 1.762
+  },
+  {
+   "text": "Cukup",
+   "start": 2.612,
+   "end": 2.887
+  },
+  {
+   "text": "satu",
+   "start": 2.888,
+   "end": 3.125
+  },
+  {
+   "text": "foto",
+   "start": 3.125,
+   "end": 3.663
+  },
+  {
+   "text": "Legoin",
+   "start": 3.938,
+   "end": 4.325
+  },
+  {
+   "text": "mengenali",
+   "start": 4.325,
+   "end": 4.663
+  },
+  {
+   "text": "kepinganmu",
+   "start": 4.662,
+   "end": 5.375
+  },
+  {
+   "text": "lalu",
+   "start": 5.65,
+   "end": 5.913
+  },
+  {
+   "text": "memberi",
+   "start": 5.912,
+   "end": 6.162
+  },
+  {
+   "text": "tiga",
+   "start": 6.162,
+   "end": 6.425
+  },
+  {
+   "text": "ide",
+   "start": 6.425,
+   "end": 6.65
+  },
+  {
+   "text": "rakitan",
+   "start": 6.65,
+   "end": 7.25
+  }
+ ]
+}

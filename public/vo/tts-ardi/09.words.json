@@ -1,0 +1,112 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Kita pilih truk ini. Ada gambar tri-di dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh.",
+ "words": [
+  {
+   "text": "Kita",
+   "start": 0.1,
+   "end": 0.425
+  },
+  {
+   "text": "pilih",
+   "start": 0.425,
+   "end": 0.675
+  },
+  {
+   "text": "truk",
+   "start": 0.675,
+   "end": 0.863
+  },
+  {
+   "text": "ini",
+   "start": 0.863,
+   "end": 1.325
+  },
+  {
+   "text": "Ada",
+   "start": 2.163,
+   "end": 2.438
+  },
+  {
+   "text": "gambar",
+   "start": 2.438,
+   "end": 2.737
+  },
+  {
+   "text": "tri-di",
+   "start": 2.737,
+   "end": 3.125
+  },
+  {
+   "text": "dan",
+   "start": 3.125,
+   "end": 3.3
+  },
+  {
+   "text": "enam",
+   "start": 3.3,
+   "end": 3.537
+  },
+  {
+   "text": "langkah",
+   "start": 3.538,
+   "end": 3.825
+  },
+  {
+   "text": "merakit",
+   "start": 3.825,
+   "end": 4.362
+  },
+  {
+   "text": "Enam",
+   "start": 5.2,
+   "end": 5.463
+  },
+  {
+   "text": "belas",
+   "start": 5.463,
+   "end": 5.65
+  },
+  {
+   "text": "kepingannya",
+   "start": 5.65,
+   "end": 6.188
+  },
+  {
+   "text": "sudah",
+   "start": 6.188,
+   "end": 6.475
+  },
+  {
+   "text": "lengkap",
+   "start": 6.475,
+   "end": 7.037
+  },
+  {
+   "text": "Modelnya",
+   "start": 7.875,
+   "end": 8.425
+  },
+  {
+   "text": "juga",
+   "start": 8.425,
+   "end": 8.663
+  },
+  {
+   "text": "bisa",
+   "start": 8.662,
+   "end": 8.9
+  },
+  {
+   "text": "kamu",
+   "start": 8.9,
+   "end": 9.088
+  },
+  {
+   "text": "unduh",
+   "start": 9.088,
+   "end": 9.588
+  }
+ ]
+}
