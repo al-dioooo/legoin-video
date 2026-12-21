@@ -1,0 +1,12 @@
+{
+  "name": "legoin-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node storyboard/capture/capture.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.0"
+  },
+  "packageManager": "pnpm@12.14.0"
+}
