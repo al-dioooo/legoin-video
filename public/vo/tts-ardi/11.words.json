@@ -1,0 +1,97 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University.",
+ "words": [
+  {
+   "text": "Legoin",
+   "start": 0.1,
+   "end": 0.925
+  },
+  {
+   "text": "Rakit",
+   "start": 1.762,
+   "end": 2.188
+  },
+  {
+   "text": "dari",
+   "start": 2.188,
+   "end": 2.35
+  },
+  {
+   "text": "kepingan",
+   "start": 2.35,
+   "end": 2.763
+  },
+  {
+   "text": "yang",
+   "start": 2.763,
+   "end": 2.925
+  },
+  {
+   "text": "kamu",
+   "start": 2.925,
+   "end": 3.137
+  },
+  {
+   "text": "punya",
+   "start": 3.138,
+   "end": 3.638
+  },
+  {
+   "text": "Dibuat",
+   "start": 4.487,
+   "end": 4.85
+  },
+  {
+   "text": "oleh",
+   "start": 4.85,
+   "end": 5.037
+  },
+  {
+   "text": "Kelompok",
+   "start": 5.037,
+   "end": 5.375
+  },
+  {
+   "text": "Lima",
+   "start": 5.375,
+   "end": 5.862
+  },
+  {
+   "text": "Visual",
+   "start": 6.125,
+   "end": 6.537
+  },
+  {
+   "text": "Komputer",
+   "start": 6.537,
+   "end": 6.9
+  },
+  {
+   "text": "Cerdas",
+   "start": 6.9,
+   "end": 7.513
+  },
+  {
+   "text": "Sekolah",
+   "start": 7.737,
+   "end": 8.113
+  },
+  {
+   "text": "Vokasi",
+   "start": 8.113,
+   "end": 8.463
+  },
+  {
+   "text": "IPB",
+   "start": 8.463,
+   "end": 8.863
+  },
+  {
+   "text": "University",
+   "start": 8.863,
+   "end": 9.688
+  }
+ ]
+}

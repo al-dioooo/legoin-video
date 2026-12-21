@@ -1,0 +1,92 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui.",
+ "words": [
+  {
+   "text": "Kepingan",
+   "start": 0.1,
+   "end": 0.512
+  },
+  {
+   "text": "yang",
+   "start": 0.512,
+   "end": 0.65
+  },
+  {
+   "text": "belum",
+   "start": 0.65,
+   "end": 0.825
+  },
+  {
+   "text": "meyakinkan",
+   "start": 0.825,
+   "end": 1.387
+  },
+  {
+   "text": "ditandai",
+   "start": 1.387,
+   "end": 1.837
+  },
+  {
+   "text": "perlu",
+   "start": 1.837,
+   "end": 2.087
+  },
+  {
+   "text": "dicek",
+   "start": 2.087,
+   "end": 2.587
+  },
+  {
+   "text": "Tinggal",
+   "start": 3.425,
+   "end": 3.725
+  },
+  {
+   "text": "pilih",
+   "start": 3.725,
+   "end": 4.25
+  },
+  {
+   "text": "perbaiki",
+   "start": 4.525,
+   "end": 4.938
+  },
+  {
+   "text": "jenis",
+   "start": 4.938,
+   "end": 5.263
+  },
+  {
+   "text": "atau",
+   "start": 5.263,
+   "end": 5.463
+  },
+  {
+   "text": "warnanya",
+   "start": 5.463,
+   "end": 6.15
+  },
+  {
+   "text": "dan",
+   "start": 6.425,
+   "end": 6.65
+  },
+  {
+   "text": "inventorimu",
+   "start": 6.65,
+   "end": 7.275
+  },
+  {
+   "text": "ikut",
+   "start": 7.275,
+   "end": 7.538
+  },
+  {
+   "text": "diperbarui",
+   "start": 7.537,
+   "end": 8.262
+  }
+ ]
+}

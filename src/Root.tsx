@@ -1,5 +1,6 @@
 import { Composition } from "remotion";
 import { Demo } from "./Demo";
+import { defaultProps } from "./props";
 import { DURATION_IN_FRAMES, FPS, HEIGHT, WIDTH } from "./timeline";
 
 export const Root: React.FC = () => (
@@ -10,5 +11,6 @@ export const Root: React.FC = () => (
     fps={FPS}
     width={WIDTH}
     height={HEIGHT}
+    defaultProps={defaultProps}
   />
 );

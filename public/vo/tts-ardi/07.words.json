@@ -1,0 +1,82 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
+ "words": [
+  {
+   "text": "Mau",
+   "start": 0.1,
+   "end": 0.363
+  },
+  {
+   "text": "merakit",
+   "start": 0.362,
+   "end": 0.688
+  },
+  {
+   "text": "apa",
+   "start": 0.688,
+   "end": 1.188
+  },
+  {
+   "text": "Pilih",
+   "start": 2.025,
+   "end": 2.288
+  },
+  {
+   "text": "temanya",
+   "start": 2.288,
+   "end": 2.9
+  },
+  {
+   "text": "kendaraan",
+   "start": 3.15,
+   "end": 3.85
+  },
+  {
+   "text": "hewan",
+   "start": 4.125,
+   "end": 4.7
+  },
+  {
+   "text": "bangunan",
+   "start": 4.95,
+   "end": 5.625
+  },
+  {
+   "text": "atau",
+   "start": 5.875,
+   "end": 6.125
+  },
+  {
+   "text": "kejutan",
+   "start": 6.125,
+   "end": 6.75
+  },
+  {
+   "text": "satu",
+   "start": 7.0,
+   "end": 7.3
+  },
+  {
+   "text": "ide",
+   "start": 7.3,
+   "end": 7.575
+  },
+  {
+   "text": "dari",
+   "start": 7.575,
+   "end": 7.775
+  },
+  {
+   "text": "tiap",
+   "start": 7.775,
+   "end": 8.013
+  },
+  {
+   "text": "tema",
+   "start": 8.012,
+   "end": 8.475
+  }
+ ]
+}

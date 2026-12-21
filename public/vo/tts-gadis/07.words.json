@@ -1,0 +1,82 @@
+{
+ "voice": "id-ID-GadisNeural",
+ "rate": "+10%",
+ "text": "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
+ "words": [
+  {
+   "text": "Mau",
+   "start": 0.1,
+   "end": 0.407
+  },
+  {
+   "text": "merakit",
+   "start": 0.407,
+   "end": 0.816
+  },
+  {
+   "text": "apa",
+   "start": 0.816,
+   "end": 1.327
+  },
+  {
+   "text": "Pilih",
+   "start": 2.084,
+   "end": 2.448
+  },
+  {
+   "text": "temanya",
+   "start": 2.448,
+   "end": 3.118
+  },
+  {
+   "text": "kendaraan",
+   "start": 3.414,
+   "end": 4.175
+  },
+  {
+   "text": "hewan",
+   "start": 4.436,
+   "end": 5.073
+  },
+  {
+   "text": "bangunan",
+   "start": 5.391,
+   "end": 6.084
+  },
+  {
+   "text": "atau",
+   "start": 6.38,
+   "end": 6.641
+  },
+  {
+   "text": "kejutan",
+   "start": 6.641,
+   "end": 7.311
+  },
+  {
+   "text": "satu",
+   "start": 7.573,
+   "end": 7.914
+  },
+  {
+   "text": "ide",
+   "start": 7.914,
+   "end": 8.289
+  },
+  {
+   "text": "dari",
+   "start": 8.289,
+   "end": 8.539
+  },
+  {
+   "text": "tiap",
+   "start": 8.539,
+   "end": 8.891
+  },
+  {
+   "text": "tema",
+   "start": 8.891,
+   "end": 9.38
+  }
+ ]
+}

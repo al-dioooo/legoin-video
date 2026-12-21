@@ -24,6 +24,20 @@ pnpm bundle   # build the Remotion bundle into build/bundle
 - `src/timeline.ts` holds each scene's timing, type, on-screen text and VO line, mirrored from `storyboard/STORYBOARD.md`. Change both together; `pnpm check:timeline` fails if they drift.
 - `src/tokens.ts` holds the design tokens from legoin-web `DESIGN.md`: colors, outlines, hard shadows and motion.
 
+## Voiceover
+
+The `voSource` prop (`VO_SOURCE` for the render scripts) picks the VO:
+
+| Source | Files | Notes |
+| --- | --- | --- |
+| `tts-ardi` (default) | `public/vo/tts-ardi/NN.mp3` | Temporary Edge neural TTS, `id-ID-ArdiNeural`. Every clip fits at +0%. |
+| `tts-gadis` | `public/vo/tts-gadis/NN.mp3` | `id-ID-GadisNeural`. Too slow for the scenes even at +10%; kept so the switch works. |
+| `recorded` | `public/vo/recorded/NN.wav` | The real VO, briefed in [`docs/VO-RECORDING.md`](docs/VO-RECORDING.md). A missing file falls back to `tts-ardi` with a console error. |
+
+`pnpm vo:tts` remakes the TTS clips (it needs [uv](https://docs.astral.sh/uv/) and network access; no key). Next to each clip it keeps the word timings as `NN.words.json` and `NN.vtt`, and it writes them all to `src/vo/tts.json` for word-synced animation. A clip fits when its speech ends 0.8 s before its scene does; the script tries +0%, +5% and +10%, then lists any clip that still doesn't fit and exits 1.
+
+Each clip starts 0.3 s into its scene. Recorded files start at the scene's first frame, since they carry 0.3 s of room tone. There's no music yet: `public/music/` and the `music` and `musicVolume` props are a muted slot.
+
 ## Related repositories
 
 - [legoin-web](https://github.com/al-dioooo/legoin-web): the web app.

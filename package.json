@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit",
     "check:timeline": "node scripts/check-timeline.mjs",
     "check": "pnpm typecheck && pnpm check:timeline",
+    "vo:tts": "node scripts/tts.mjs",
     "capture": "node storyboard/capture/capture.mjs",
     "sheet": "node storyboard/sheet/render.mjs"
   },

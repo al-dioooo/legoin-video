@@ -1,0 +1,87 @@
+{
+ "voice": "id-ID-ArdiNeural",
+ "rate": "+0%",
+ "text": "Masuk dulu ke akunmu. Lalu sebar kepingan di meja polos, saling berjauhan, dan foto dari atas.",
+ "words": [
+  {
+   "text": "Masuk",
+   "start": 0.1,
+   "end": 0.475
+  },
+  {
+   "text": "dulu",
+   "start": 0.475,
+   "end": 0.725
+  },
+  {
+   "text": "ke",
+   "start": 0.725,
+   "end": 0.787
+  },
+  {
+   "text": "akunmu",
+   "start": 0.787,
+   "end": 1.387
+  },
+  {
+   "text": "Lalu",
+   "start": 2.225,
+   "end": 2.475
+  },
+  {
+   "text": "sebar",
+   "start": 2.475,
+   "end": 2.712
+  },
+  {
+   "text": "kepingan",
+   "start": 2.712,
+   "end": 3.087
+  },
+  {
+   "text": "di",
+   "start": 3.087,
+   "end": 3.163
+  },
+  {
+   "text": "meja",
+   "start": 3.163,
+   "end": 3.425
+  },
+  {
+   "text": "polos",
+   "start": 3.425,
+   "end": 3.95
+  },
+  {
+   "text": "saling",
+   "start": 4.162,
+   "end": 4.45
+  },
+  {
+   "text": "berjauhan",
+   "start": 4.45,
+   "end": 5.188
+  },
+  {
+   "text": "dan",
+   "start": 5.45,
+   "end": 5.663
+  },
+  {
+   "text": "foto",
+   "start": 5.662,
+   "end": 5.95
+  },
+  {
+   "text": "dari",
+   "start": 5.95,
+   "end": 6.112
+  },
+  {
+   "text": "atas",
+   "start": 6.112,
+   "end": 6.65
+  }
+ ]
+}

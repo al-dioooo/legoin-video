@@ -1,0 +1,162 @@
+{
+ "voice": "id-ID-GadisNeural",
+ "rate": "+10%",
+ "text": "Di balik layar ada tiga tahap. Yolo sebelas en menemukan tiap kepingan, Mobile-net vi tiga mengenali jenis part-nya, dan Kei-mins membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
+ "words": [
+  {
+   "text": "Di",
+   "start": 0.1,
+   "end": 0.27
+  },
+  {
+   "text": "balik",
+   "start": 0.27,
+   "end": 0.577
+  },
+  {
+   "text": "layar",
+   "start": 0.577,
+   "end": 0.975
+  },
+  {
+   "text": "ada",
+   "start": 0.975,
+   "end": 1.316
+  },
+  {
+   "text": "tiga",
+   "start": 1.316,
+   "end": 1.714
+  },
+  {
+   "text": "tahap",
+   "start": 1.714,
+   "end": 2.157
+  },
+  {
+   "text": "Yolo",
+   "start": 2.914,
+   "end": 3.289
+  },
+  {
+   "text": "sebelas",
+   "start": 3.289,
+   "end": 3.63
+  },
+  {
+   "text": "en",
+   "start": 3.63,
+   "end": 3.857
+  },
+  {
+   "text": "menemukan",
+   "start": 3.857,
+   "end": 4.357
+  },
+  {
+   "text": "tiap",
+   "start": 4.357,
+   "end": 4.63
+  },
+  {
+   "text": "kepingan",
+   "start": 4.63,
+   "end": 5.255
+  },
+  {
+   "text": "Mobile-net",
+   "start": 5.573,
+   "end": 6.095
+  },
+  {
+   "text": "vi",
+   "start": 6.095,
+   "end": 6.436
+  },
+  {
+   "text": "tiga",
+   "start": 6.436,
+   "end": 6.789
+  },
+  {
+   "text": "mengenali",
+   "start": 6.789,
+   "end": 7.198
+  },
+  {
+   "text": "jenis",
+   "start": 7.198,
+   "end": 7.539
+  },
+  {
+   "text": "part-nya",
+   "start": 7.539,
+   "end": 8.107
+  },
+  {
+   "text": "dan",
+   "start": 8.357,
+   "end": 8.573
+  },
+  {
+   "text": "Kei-mins",
+   "start": 8.573,
+   "end": 9.13
+  },
+  {
+   "text": "membaca",
+   "start": 9.13,
+   "end": 9.618
+  },
+  {
+   "text": "warnanya",
+   "start": 9.618,
+   "end": 10.323
+  },
+  {
+   "text": "Di",
+   "start": 11.084,
+   "end": 11.277
+  },
+  {
+   "text": "foto",
+   "start": 11.277,
+   "end": 11.595
+  },
+  {
+   "text": "ini",
+   "start": 11.595,
+   "end": 12.05
+  },
+  {
+   "text": "Legoin",
+   "start": 12.391,
+   "end": 12.823
+  },
+  {
+   "text": "menemukan",
+   "start": 12.823,
+   "end": 13.38
+  },
+  {
+   "text": "dua",
+   "start": 13.38,
+   "end": 13.618
+  },
+  {
+   "text": "puluh",
+   "start": 13.618,
+   "end": 13.891
+  },
+  {
+   "text": "sembilan",
+   "start": 13.891,
+   "end": 14.38
+  },
+  {
+   "text": "kepingan",
+   "start": 14.38,
+   "end": 15.016
+  }
+ ]
+}

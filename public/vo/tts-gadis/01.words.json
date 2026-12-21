@@ -1,0 +1,87 @@
+{
+ "voice": "id-ID-GadisNeural",
+ "rate": "+10%",
+ "text": "Kepingan LEGO dari banyak set, campur jadi satu. Mau merakit apa, ya? Bingung mulainya dari mana.",
+ "words": [
+  {
+   "text": "Kepingan",
+   "start": 0.1,
+   "end": 0.532
+  },
+  {
+   "text": "LEGO",
+   "start": 0.532,
+   "end": 0.93
+  },
+  {
+   "text": "dari",
+   "start": 0.93,
+   "end": 1.134
+  },
+  {
+   "text": "banyak",
+   "start": 1.134,
+   "end": 1.498
+  },
+  {
+   "text": "set",
+   "start": 1.498,
+   "end": 1.793
+  },
+  {
+   "text": "campur",
+   "start": 2.089,
+   "end": 2.634
+  },
+  {
+   "text": "jadi",
+   "start": 2.634,
+   "end": 3.02
+  },
+  {
+   "text": "satu",
+   "start": 3.02,
+   "end": 3.566
+  },
+  {
+   "text": "Mau",
+   "start": 4.323,
+   "end": 4.618
+  },
+  {
+   "text": "merakit",
+   "start": 4.618,
+   "end": 5.039
+  },
+  {
+   "text": "apa",
+   "start": 5.039,
+   "end": 5.618
+  },
+  {
+   "text": "ya",
+   "start": 5.925,
+   "end": 6.334
+  },
+  {
+   "text": "Bingung",
+   "start": 7.095,
+   "end": 7.539
+  },
+  {
+   "text": "mulainya",
+   "start": 7.539,
+   "end": 8.05
+  },
+  {
+   "text": "dari",
+   "start": 8.05,
+   "end": 8.391
+  },
+  {
+   "text": "mana",
+   "start": 8.391,
+   "end": 8.925
+  }
+ ]
+}
