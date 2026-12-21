@@ -1,7 +1,7 @@
 # Legoin demo video: storyboard
 
 - **Length:** 1:30, 16:9, 1920×1080, Bahasa Indonesia voiceover
-- **Status:** phase 2 draft for review. Scenes 8 and 9 use fallback builds until the live recapture. Remotion comes later.
+- **Status:** phase 2 draft for review. Scenes 8–10 show the live Kendaraan set from the 29-piece scan. Remotion comes later.
 - **Contact sheet:** [PDF](contact-sheet.pdf) · [PNG](contact-sheet.png) · [Full-size frames](frames/). From the repo root, run `pnpm install --frozen-lockfile` then `pnpm sheet` with Chrome in the Playwright cache (`pnpm exec playwright install chromium` if needed). This reads the scene table and numbered frames offline, without calling the app or an image model.
 - **Captures:** `captures/`, from the real app against a local legoin-api. How to make them again: [`capture/README.md`](capture/README.md).
 
@@ -21,7 +21,7 @@ Someone has a pile of loose bricks from many sets and no idea what to build. The
 | 6 | 0:39–0:47 | 8 s | UI-real | A selected piece with its confidence and the correction form (`07-results-piece.png`), then the whole inventory (`08-results-inventory.png`) | The selected box lifts and tilts; the panel clicks in; pan down to the inventory tiles | "Perlu dicek" | Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui. |
 | 7 | 0:47–0:54 | 7 s | UI-real | Theme picker, "Mau merakit apa?" (`09-ideas-theme.png`) | The step marker slides from 2 to 3; cursor picks **Kendaraan**, which turns yellow | "3 · Ide" | Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema. |
 | 8 | 0:54–1:06 | 12 s | hybrid | Three dashed placeholders with pulsing studs (`10-ideas-building.png`), then the first card (`11-ideas-first.png`), then all three (`12-ideas-ready.png`). A small mograph inset: photo + pieces → Claude → BrickLayer check | Placeholders pulse; each card replaces its placeholder with a click-in; the inset draws itself as an ink diagram | "Dirakit dari kepinganmu" · "Dicek BrickLayer" | Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan. |
-| 9 | 1:06–1:15 | 9 s | UI-real | One idea as a booklet page: the rendered build, steps and parts (`13-idea-detail.png`), then what's missing (`14-idea-missing.png`); a phone version (`m03-phone-idea.png`) slides in beside it | Push-in on the rendered build; steps tick off one by one; phone frame slides up from the bottom right | "Unduh model 3D (.ldr)" | Buka salah satu ide: ada gambar 3D-nya, langkah merakit, part yang dipakai, dan yang masih kurang. Model 3D-nya juga bisa diunduh. |
+| 9 | 1:06–1:15 | 9 s | UI-real | Truk Box Warna-warni: the rendered truck, steps and parts (`13-idea-detail.png`), then all 16 pieces accounted for (`14-idea-missing.png`); a phone version (`m03-phone-idea.png`) slides in beside it | Push in on the truck; tick off the six steps; slide the phone up from the bottom right | "Unduh model 3D (.ldr)" | Kita pilih truk ini. Ada gambar 3D dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh. |
 | 10 | 1:15–1:21 | 6 s | UI-real | Scan history with the scans and their ideas (`15-history.png`) | Cards click in with a stagger; slow drift up | "Riwayat pindai" | Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun. |
 | 11 | 1:21–1:30 | 9 s | mograph | The Legoin logo and tagline on paper, a marquee tape band, and the team credit | Logo clicks in; tagline words drop in; tape scrolls; hold, then cut to black | "Rakit dari kepingan yang kamu punya." · "Kelompok 5 · Visual Komputer Cerdas · SV IPB University" | Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University. |
 
@@ -39,7 +39,7 @@ Spoken at a relaxed pace, about 2.2 words a second. Numbers are written as they'
 | 6 | 0:39 | Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui. | 17 |
 | 7 | 0:47 | Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema. | 15 |
 | 8 | 0:54 | Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan. | 27 |
-| 9 | 1:06 | Buka salah satu ide: ada gambar 3D-nya, langkah merakit, part yang dipakai, dan yang masih kurang. Model 3D-nya juga bisa diunduh. | 21 |
+| 9 | 1:06 | Kita pilih truk ini. Ada gambar 3D dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh. | 21 |
 | 10 | 1:15 | Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun. | 14 |
 | 11 | 1:21 | Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University. | 18 |
 | | | **Total** | **198** |
@@ -78,8 +78,8 @@ Pronunciation: "YOLO11n" as *yolo sebelas en*, "MobileNetV3" as *mobile-net vi t
 
 ## Frame prompts (phase 2)
 
-The **1920×1080 PNGs** combine generated illustrations with original screenshot crops. `generate_image` received `aspect_ratio: 16:9` and `image_size: 1536x1024`. The returned art was 3:2. For the wide cut, the paper was extended on scenes 2–3 and cropped vertically elsewhere. The UI was composited directly from the PNGs, not regenerated. The logo follows legoin-web's `LogoMark`. Titles, tags, frames, arrows and rings were added separately, including the replacement labels on 8–9.
- 
+The **1920×1080 PNGs** combine generated illustrations with original screenshot crops. `generate_image` received `aspect_ratio: 16:9` and `image_size: 1536x1024`. The returned art was 3:2. For the wide cut, the paper was extended on scenes 2–3 and cropped vertically elsewhere. The UI was composited directly from the PNGs, not regenerated. The logo follows legoin-web's `LogoMark`. Titles, tags, frames, arrows and rings were added separately.
+
 ### Generation record
 
 The exact `subject` for each scene is the following four lines, in order. Omit line 1 for mograph. Use the literal Markdown source of each quoted brief below, without its leading `> `. The Image numbers also specify the ordered `input` array, relative to `captures/`. All inputs were under 35 MiB and sent at original size.
@@ -91,7 +91,7 @@ The exact `subject` for each scene is the following four lines, in order. Omit l
 
 Shared capture instruction: `These are locked foreground captures, for palette and subject reference only. Render just the illustrated backing layer for this composition. Leave the middle free for exact screenshots. NO screenshot, photo, UI, frame, browser, lettering, tags or words in your layer; those will be overlaid in post from the original PNGs. Restrict decoration to outer 18% side margins.`
 
-Each scene used one successful generation call. Two initial CLI launches (1 and 2) failed without returning art. Scene 11 returned three variants in one call; the third kept the corner shadows clear of the credit band.
+Scenes 8 and 9 each used the second illustration generated with the live captures, to leave room for the diagram and enlarge the truck. The other scenes used one successful generation call each. Two initial CLI launches (1 and 2) failed without returning art. Scene 11 returned three variants in one call; the third kept the corner shadows clear of the credit band.
 
 **For every frame that uses a capture:** use the named PNG(s) from `storyboard/captures/` as input images. Keep the real UI pixels and text exactly as they are: don't redraw, retype, translate, restyle or "clean up" anything inside the captured UI. Edits go around and on top of it: framing, crops, callouts, rings and overlays.
 
@@ -176,23 +176,21 @@ Each scene used one successful generation call. Two initial CLI launches (1 and 
 
 [08-ide.png](frames/08-ide.png) · `gpt-image-2-codex` · 1536×1024 · low
 
-**Will be replaced:** these are fallback cards, not the output of the AI flow shown in the diagram. Replace the filmstrip and cards after the approved live recapture.
-
 `Image 1: 10-ideas-building.png; Image 2: 11-ideas-first.png; Image 3: 12-ideas-ready.png`
 
-**Layer:** At top right a die-cut isometric illustration of two colorful toy bricks about to snap together, alignment marks and ink action lines between them. Left and bottom clear.
+**Layer:** At top right a die-cut isometric illustration of two colorful toy bricks about to snap together, alignment marks and ink action lines between them. Place both bricks within x=1320–1480 and y=160–420, clear of the later diagram. Left and bottom clear.
 
 > Inputs: `10-ideas-building.png`, `11-ideas-first.png`, `12-ideas-ready.png`. Main image: `12-ideas-ready.png` zoom-cropped to the three idea cards with their rendered builds, filling the upper 70% of the frame in a browser frame. Along the bottom, two small crops side by side as a "before" filmstrip: the three dashed placeholders from `10-ideas-building.png`, then the first card with two placeholders from `11-ideas-first.png`, joined by ink arrows to the main image. Top right, a small mograph diagram on paper #fbf8f1: a photo icon plus a brick icon, an arrow to a white card "Claude", an arrow to a yellow #f2cd37 sticker "Dicek BrickLayer", all ink-outlined with hard shadows. Keep the UI pixels and text unchanged.
 
 ### Scene 9: UI-real
 
-[09-roket.png](frames/09-roket.png) · `gpt-image-2-codex` · 1536×1024 · low
+[09-truk.png](frames/09-truk.png) · `gpt-image-2-codex` · 1536×1024 · low
 
-**Will be replaced:** Roket is a library model. Replace the desktop detail, missing-parts summary and phone preview together after the approved live recapture.
+The desktop view joins the overlapping detail and missing-parts screenshots at the same scroll position so all six steps fit.
 
 `Image 1: 13-idea-detail.png; Image 2: 14-idea-missing.png; Image 3: m03-phone-idea.png`
 
-**Layer:** On the extreme left a small die-cut red and white brick rocket with yellow paper flames, flying upwards with a swirly ink dotted trajectory. Right edge two tiny yellow glints.
+**Layer:** On the far left a die-cut toy delivery truck built of blue, red and yellow bricks, two black block wheels, with three ink speed lines behind it. Draw a lively three-quarter view angled upwards. Make it fill the left margin between x=35 and x=220, centered vertically, clear of all edges. Keep the right edge empty.
 
 > Inputs: `13-idea-detail.png`, `14-idea-missing.png`, `m03-phone-idea.png`. Left 65%: `13-idea-detail.png` in a browser frame with an ink outline and hard shadow, zoom-cropped to the title, steps and the rendered build. Draw a yellow #f2cd37 ring around the **Unduh model 3D (.ldr)** button. Right 35%: `m03-phone-idea.png` in a simple black phone frame (rounded, thin bezel, ink outline, hard shadow), overlapping the browser by a stud or two. Small inset at the bottom left: `14-idea-missing.png` cropped to the "Yang masih kurang" card. Paper #fbf8f1 background with stud rings. Keep the UI pixels and text unchanged.
 
@@ -235,12 +233,12 @@ Desktop captures are 3840×2160 (1920×1080 at 2×); phone captures are 1170×25
 | `12-ideas-ready.png` | All three ideas with their rendered builds |
 | `13-idea-detail.png` | One idea as a booklet page: title, difficulty, steps, rendered build, `.ldr` download, parts used |
 | `13-idea-detail-full.png` | The whole idea page, for pans |
-| `14-idea-missing.png` | "Yang masih kurang": needed, owned and missing counts, and the missing parts |
+| `14-idea-missing.png` | "Yang masih kurang": 16 needed, 16 owned, 0 missing |
 | `15-history.png` | "Riwayat pindai" with three scans and their ideas' titles |
 | `m01-phone-results.png` | Phone: results with boxes and labels |
 | `m02-phone-ideas.png` | Phone: the ideas list |
 | `m03-phone-idea.png` | Phone: an idea with its rendered build |
 
-### Known gap in these captures
+### Live builds in scenes 8–10
 
-Scenes 8 and 9 use real UI with checked library builds (Roket, Gokar, Truk pengantar). The VO describes the intended live flow. Wait for explicit approval before running `CAPTURE_LIVE=1 pnpm capture`. Confirm generated builds before replacing the frames, match the titles in scene 10's history, remove the replacement notes and rebuild both sheets.
+Claude built all three vehicles from the same 29-piece scan. The truck arrived first. All three cards say “Cukup dengan kepinganmu”. The six steps and 16 pieces in scene 9 come from the truck's [full detail page](captures/13-idea-detail-full.png).
