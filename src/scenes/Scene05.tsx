@@ -1,0 +1,148 @@
+import { Img, staticFile, useCurrentFrame } from "remotion";
+import { photoIn } from "../captures";
+import { SceneShell } from "../components/SceneShell";
+import { Piece, Shot } from "../components/Shot";
+import { Sticker } from "../components/Sticker";
+import { detections, PHOTO } from "../data/scan";
+import { font } from "../fonts";
+import { camera, clickIn, progress } from "../motion";
+import { color, ease, hardShadow, outline, radius, shadowOffset } from "../tokens";
+import { useWordCue } from "../vo/Voiceover";
+
+const ASPECT = 1.5;
+const BROWSER = { left: 370, top: 28, width: 1180 };
+const P = photoIn.results;
+const BOX_STAGGER = 3;
+
+/**
+ * Each detection box with the label above it, as a rect of the results page, top to
+ * bottom: these click in one by one over the clean photo.
+ */
+const BOXES = detections
+  .map((d) => {
+    const x = P.x + d.x * P.w;
+    const y = P.y + d.y * P.h;
+    const w = d.w * P.w;
+    return { x: x - 5, y: Math.max(P.y, y - 26), w: Math.max(w + 10, 70), h: y + d.h * P.h + 5 - Math.max(P.y, y - 26) };
+  })
+  .sort((a, b) => a.y - b.y || a.x - b.x);
+
+const STAGES = [
+  { name: "YOLO11n", job: "temukan", word: "Yolo", fallback: 3.03 },
+  { name: "MobileNetV3", job: "kenali", word: "Mobile", fallback: 5.26 },
+  { name: "K-Means", job: "warna", word: "Kei", fallback: 7.95 },
+] as const;
+
+const StageCard: React.FC<{ name: string; job: string; style: React.CSSProperties }> = ({ name, job, style }) => (
+  <div
+    style={{
+      position: "absolute",
+      top: 880,
+      width: 380,
+      height: 128,
+      display: "flex",
+      flexDirection: "column",
+      alignItems: "center",
+      justifyContent: "center",
+      gap: 4,
+      backgroundColor: color.card,
+      border: `${outline.card}px solid ${color.ink}`,
+      borderRadius: radius.card,
+      boxShadow: hardShadow(shadowOffset.card),
+      ...style,
+    }}
+  >
+    <div style={{ fontFamily: font.display, fontSize: 42, lineHeight: 1.2, color: color.ink }}>{name}</div>
+    <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 28, lineHeight: 1.3, color: color.inkSecondary }}>{job}</div>
+  </div>
+);
+
+const Arrow: React.FC<{ left: number; draw: number }> = ({ left, draw }) => (
+  <svg width={60} height={40} style={{ position: "absolute", left, top: 924, overflow: "visible" }}>
+    <path
+      d="M4 20 H50 M36 7 L52 20 L36 33"
+      fill="none"
+      stroke={color.ink}
+      strokeWidth={6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      pathLength={1}
+      strokeDasharray={1}
+      strokeDashoffset={1 - draw}
+    />
+  </svg>
+);
+
+/**
+ * Hybrid: the results page with every box clicking in over the clean photo while the
+ * count rolls up, a slow zoom on the photo, and the three-stage strip below.
+ */
+export const Scene05: React.FC = () => {
+  const frame = useCurrentFrame();
+  const stageAt = STAGES.map((s) => useWordCue(5, s.word, s.fallback));
+  const tiap = useWordCue(5, "tiap", 4.21);
+  const sembilan = useWordCue(5, "sembilan", 12.51);
+  const boxesAt = stageAt[0]!;
+  // The count rolls up with the boxes, one per box.
+  const shown = BOXES.filter((_, i) => frame >= boxesAt + i * BOX_STAGGER).length;
+
+  // The count bumps when the VO says "dua puluh sembilan".
+  const bump = 1 + 0.18 * Math.sin(Math.PI * progress(frame, sembilan - 2, 12, ease.outExpo));
+  const metric = clickIn(frame, tiap, { drop: 36, rotate: -4 });
+
+  return (
+    <SceneShell>
+      <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
+        <Shot
+          capture="results"
+          view={camera(frame, [[8, { cx: 1000, cy: 745, w: 1290 }], [420, { cx: 820, cy: 745, w: 1020 }]], ASPECT)}
+          width={BROWSER.width}
+          style={BROWSER}
+        >
+          <Img
+            src={staticFile(PHOTO.file)}
+            style={{ position: "absolute", left: P.x, top: P.y, width: P.w, height: P.h, borderRadius: 13 }}
+          />
+          {BOXES.map((rect, i) => {
+            const at = boxesAt + i * BOX_STAGGER;
+            if (frame < at) return null;
+            const drop = clickIn(frame, at, { drop: 8 });
+            return <Piece key={`${rect.x}-${rect.y}`} rect={rect} style={{ transform: drop.transform, opacity: drop.opacity }} />;
+          })}
+        </Shot>
+      </div>
+      <div style={{ position: "absolute", left: 70, top: 300, ...metric }}>
+        <Sticker face="mono" size={40} rotate={0}>
+          mAP@50 0,992
+        </Sticker>
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: 1500,
+          top: 330,
+          ...clickIn(frame, boxesAt - 6, { drop: 36, rotate: 3 }),
+        }}
+      >
+        <div style={{ transform: `scale(${bump})` }}>
+          <Sticker face="mono" size={44} tone="card" rotate={0}>
+            {`${shown} kepingan`}
+          </Sticker>
+        </div>
+      </div>
+      {STAGES.map((stage, i) => {
+        const at = stageAt[i]!;
+        return (
+          <div key={stage.name}>
+            <StageCard
+              name={stage.name}
+              job={stage.job}
+              style={{ left: 290 + i * 470, ...clickIn(frame, at - 3, { drop: 30, rotate: i === 1 ? 1 : -1 }) }}
+            />
+            {i > 0 ? <Arrow left={290 + i * 470 - 78} draw={progress(frame, at - 14, 10, ease.outExpo)} /> : null}
+          </div>
+        );
+      })}
+    </SceneShell>
+  );
+};

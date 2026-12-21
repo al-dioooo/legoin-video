@@ -24,6 +24,15 @@ pnpm bundle   # build the Remotion bundle into build/bundle
 - `src/timeline.ts` holds each scene's timing, type, on-screen text and VO line, mirrored from `storyboard/STORYBOARD.md`. Change both together; `pnpm check:timeline` fails if they drift.
 - `src/tokens.ts` holds the design tokens from legoin-web `DESIGN.md`: colors, outlines, hard shadows and motion.
 
+## Scenes
+
+One component per scene in `src/scenes/` (`Scene01.tsx` to `Scene11.tsx`), each placed by `src/timeline.ts`.
+
+- **UI-real and hybrid scenes** animate the real captures in `public/captures/`, which are unchanged copies of `storyboard/captures/`. They pan, zoom, crop, ring and click in parts of the page; nothing in the UI is redrawn or retyped. `src/captures.ts` holds the capture sizes and the measured rects of what the scenes point at.
+- **Scene 5** reveals the detection boxes over the original scan photo (`public/captures/scan-photo.jpg`), using the scan's own boxes in `src/data/scan.ts`.
+- **Mograph scenes** (1, 2, 5's stage strip, 11) are drawn in the Legoin style from `src/tokens.ts`.
+- Word-synced beats follow the VO's word timings through `useWordCue()`, so a stage card lands when its name is spoken.
+
 ## Voiceover
 
 The `voSource` prop (`VO_SOURCE` for the render scripts) picks the VO:

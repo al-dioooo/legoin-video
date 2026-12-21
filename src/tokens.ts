@@ -21,6 +21,8 @@ export const color = {
   studLitSoft: "rgb(242 205 55 / 0.6)",
   logoBrick: "#f2cd37",
   logoInk: "#05131d",
+  /** The final cut to black. */
+  black: "#000000",
 } as const;
 
 /** Brick colors are data: they paint real bricks only. */
