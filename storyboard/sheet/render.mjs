@@ -48,7 +48,7 @@ try {
     h1 { font-size:115px; letter-spacing:-4px; color:#f2cd37; line-height:1.1 }
     h2 { font-size:46px; margin:12px 0 56px }
     aside p { font-size:30px; line-height:1.45 }
-  </style><body><section><aside><h1>Legoin</h1><h2>Papan cerita · 01:30</h2>
+  </style><body><section><aside><h1>Legoin</h1><h2>Papan cerita · ${scenes.at(-1).time.split('–')[1]}</h2>
     <p>Kelompok 5 · Visual Komputer Cerdas<br>Sekolah Vokasi IPB University<br>1920 × 1080 · Bahasa Indonesia</p></aside>
     </section></body></html>`);
   await page.evaluate(async scenes => {

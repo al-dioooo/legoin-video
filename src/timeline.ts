@@ -5,7 +5,7 @@
 export const FPS = 30;
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
-export const DURATION_IN_SECONDS = 90;
+export const DURATION_IN_SECONDS = 108.5;
 export const DURATION_IN_FRAMES = DURATION_IN_SECONDS * FPS;
 
 export type SceneType = "mograph" | "hybrid" | "UI-real";
@@ -14,7 +14,7 @@ export type Scene = {
   /** Scene number, 1–11. Clip files use it zero-padded: `01.mp3`. */
   readonly id: number;
   readonly slug: string;
-  /** Start and length in whole seconds, as in the storyboard. */
+  /** Start and length in seconds, on half-second steps, as in the storyboard. */
   readonly start: number;
   readonly duration: number;
   readonly type: SceneType;
@@ -33,7 +33,7 @@ export const scenes = [
     id: 1,
     slug: "pertanyaan",
     start: 0,
-    duration: 7,
+    duration: 9,
     type: "mograph",
     onScreen: ["Mau rakit apa?"],
     vo: "Kepingan LEGO dari banyak set, campur jadi satu. Mau merakit apa, ya? Bingung mulainya dari mana.",
@@ -44,8 +44,8 @@ export const scenes = [
   {
     id: 2,
     slug: "legoin",
-    start: 7,
-    duration: 6,
+    start: 9,
+    duration: 8.5,
     type: "hybrid",
     onScreen: ["Legoin"],
     vo: "Kenalin, Legoin. Cukup satu foto, Legoin mengenali kepinganmu, lalu memberi tiga ide rakitan.",
@@ -56,8 +56,8 @@ export const scenes = [
   {
     id: 3,
     slug: "foto",
-    start: 13,
-    duration: 7,
+    start: 17.5,
+    duration: 8,
     type: "UI-real",
     onScreen: ["1 · Foto"],
     vo: "Masuk dulu ke akunmu. Lalu sebar kepingan di meja polos, saling berjauhan, dan foto dari atas.",
@@ -68,8 +68,8 @@ export const scenes = [
   {
     id: 4,
     slug: "pindai",
-    start: 20,
-    duration: 7,
+    start: 25.5,
+    duration: 9,
     type: "UI-real",
     onScreen: ["Memindai…"],
     vo: "Unggah fotonya, tekan Pindai kepingan. Legoin mencari kepingan, mengenali jenis part, lalu membaca warnanya.",
@@ -80,8 +80,8 @@ export const scenes = [
   {
     id: 5,
     slug: "deteksi",
-    start: 27,
-    duration: 12,
+    start: 34.5,
+    duration: 14.5,
     type: "hybrid",
     onScreen: ["YOLO11n → MobileNetV3 → K-Means", "mAP@50 0,992", "29 kepingan"],
     vo: "Di balik layar ada tiga tahap. YOLO11n menemukan tiap kepingan, MobileNetV3 mengenali jenis part-nya, dan K-Means membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
@@ -92,8 +92,8 @@ export const scenes = [
   {
     id: 6,
     slug: "inventori",
-    start: 39,
-    duration: 8,
+    start: 49,
+    duration: 9.5,
     type: "UI-real",
     onScreen: ["Perlu dicek"],
     vo: "Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui.",
@@ -104,8 +104,8 @@ export const scenes = [
   {
     id: 7,
     slug: "tema",
-    start: 47,
-    duration: 7,
+    start: 58.5,
+    duration: 10,
     type: "UI-real",
     onScreen: ["3 · Ide"],
     vo: "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
@@ -116,7 +116,7 @@ export const scenes = [
   {
     id: 8,
     slug: "ide",
-    start: 54,
+    start: 68.5,
     duration: 12,
     type: "hybrid",
     onScreen: ["Dirakit dari kepinganmu", "Dicek BrickLayer"],
@@ -128,8 +128,8 @@ export const scenes = [
   {
     id: 9,
     slug: "truk",
-    start: 66,
-    duration: 9,
+    start: 80.5,
+    duration: 11,
     type: "UI-real",
     onScreen: ["Unduh model 3D (.ldr)"],
     vo: "Kita pilih truk ini. Ada gambar 3D dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh.",
@@ -140,7 +140,7 @@ export const scenes = [
   {
     id: 10,
     slug: "riwayat",
-    start: 75,
+    start: 91.5,
     duration: 6,
     type: "UI-real",
     onScreen: ["Riwayat pindai"],
@@ -152,8 +152,8 @@ export const scenes = [
   {
     id: 11,
     slug: "penutup",
-    start: 81,
-    duration: 9,
+    start: 97.5,
+    duration: 11,
     type: "mograph",
     onScreen: [
       "Rakit dari kepingan yang kamu punya.",

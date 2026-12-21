@@ -37,6 +37,7 @@ for (const [i, scene] of scenes.entries()) {
   expect(scene.id, "on-screen text", scene.onScreen, [...(onScreen ?? "").matchAll(/"([^"]+)"/g)].map((m) => m[1]));
   expect(scene.id, "VO", scene.vo, vo);
   expect(scene.id, "VO script line", scene.vo, voRows[i]?.[2]);
+  expect(scene.id, "VO script time", scene.start, seconds(voRows[i]?.[1] ?? ""));
 }
 
 const last = scenes.at(-1);
