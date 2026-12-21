@@ -3,9 +3,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "capture": "node storyboard/capture/capture.mjs"
+    "capture": "node storyboard/capture/capture.mjs",
+    "sheet": "node storyboard/sheet/render.mjs"
   },
   "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
     "playwright": "1.65.0"
   },
   "packageManager": "pnpm@12.14.0"

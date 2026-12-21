@@ -166,11 +166,17 @@ importers:
 
   .:
     devDependencies:
+      '@fontsource-variable/dm-sans':
+        specifier: ^5.3.1
+        version: 5.3.1
       playwright:
         specifier: 1.65.0
         version: 1.65.0
 
 packages:
+
+  '@fontsource-variable/dm-sans@5.3.1':
+    resolution: {integrity: sha512-0BcrkzE8zG/6tShi1iXIZ2HXRflTtgtKICxRGOOls/+oxrOhDRbDGdmHvRIe4DY6XcDVP6fukIQJGBSmNEygeg==}
 
   playwright-core@1.65.0:
     resolution: {integrity: sha512-vNSKgH6YqtN7cdT/L334zo0a+YwkrpicyrHJlWWPIm/Q+Nn2SWInil01oT0mbu96U4GgoRtCYQD9CzJQgju+lA==}
@@ -183,6 +189,8 @@ packages:
     hasBin: true
 
 snapshots:
+
+  '@fontsource-variable/dm-sans@5.3.1': {}
 
   playwright-core@1.65.0: {}
 
