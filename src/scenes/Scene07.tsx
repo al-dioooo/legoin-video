@@ -3,11 +3,13 @@ import { ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Cursor, Piece, Ring, Shot, useShotScale } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, press, progress } from "../motion";
+import { camera, clickIn, framing, press, progress } from "../motion";
 import { color, duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const ASPECT = 1.6;
+/** The page top, whole header and themes down to the gutter above the footer. */
+const THEMES = { x: 380, y: 0, w: 1165, h: 620 };
+const ASPECT = THEMES.w / THEMES.h;
 const BROWSER = { left: 250, top: 92, width: 1400 };
 const T = ui.ideasTheme;
 const [KENDARAAN] = T.cards;
@@ -55,7 +57,8 @@ export const Scene07: React.FC = () => {
   const marker = progress(frame, 9, duration.morph, ease.inOut);
   const click = kendaraan;
   const pressed = press(frame, click);
-  const target = { x: KENDARAAN.x + 150, y: KENDARAAN.y + 70 };
+  // The click lands on the card's empty right side, clear of its label.
+  const target = { x: KENDARAAN.x + 255, y: KENDARAAN.y + 45 };
   const travel = progress(frame, click - 34, 30, ease.inOut);
   // Before the click Kendaraan shows unselected: the same card with its yellow fill washed
   // to white. After it, the real yellow card wipes in from the click.
@@ -64,7 +67,7 @@ export const Scene07: React.FC = () => {
   return (
     <SceneShell>
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
-        <Shot capture="ideasTheme" view={camera(frame, [[0, { cx: 830, cy: 312, w: 1000 }]], ASPECT)} width={BROWSER.width} style={BROWSER}>
+        <Shot capture="ideasTheme" view={camera(frame, [[0, framing(THEMES)]], ASPECT)} width={BROWSER.width} style={BROWSER}>
           <StepMarker t={marker} />
           {wipe < 1 ? (
             <Piece

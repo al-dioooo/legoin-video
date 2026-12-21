@@ -2,11 +2,18 @@ import { spring, useCurrentFrame } from "remotion";
 import { ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Ring, Shot, useShotScale } from "../components/Shot";
-import { camera, clickIn, progress } from "../motion";
+import { camera, clickIn, framing, MOVE_FADE, progress } from "../motion";
 import { FPS } from "../timeline";
 import { color, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
+/**
+ * Three framings on the page's gutters: the whole page to the gutter under step 6, the
+ * truck render with its download button, and the six steps with parts and what's missing.
+ */
+const OVERVIEW = { x: 180, y: 84, w: 1561, h: 1055 };
+const TRUCK = { x: 1050, y: 200, w: 600, h: 405 };
+const STEPS = { x: 365, y: 532, w: 1190, h: 804 };
 const ASPECT = 1.48;
 const BROWSER = { left: 64, top: 90, width: 1210 };
 const D = ui.ideaDetail;
@@ -42,7 +49,6 @@ export const Scene09: React.FC = () => {
   const frame = useCurrentFrame();
   const ada = useWordCue(9, "Ada", 2.46);
   const enam = useWordCue(9, "enam", 3.6);
-  const belas = useWordCue(9, "Enam", 5.5, 1);
   const lengkap = useWordCue(9, "lengkap", 6.77);
   const modelnya = useWordCue(9, "Modelnya", 8.18);
   const unduh = useWordCue(9, "unduh", 9.39);
@@ -57,18 +63,17 @@ export const Scene09: React.FC = () => {
           view={camera(
             frame,
             [
-              [4, { cx: 960, cy: 520, w: 1200 }],
-              [ada - 6, { cx: 1250, cy: 390, w: 760 }],
-              [enam - 8, { cx: 1250, cy: 390, w: 760 }],
-              [enam + 10, { cx: 715, cy: 835, w: 900 }],
-              [belas - 6, { cx: 715, cy: 835, w: 900 }],
-              [belas + 14, { cx: 1290, cy: 960, w: 700 }],
-              [modelnya - 10, { cx: 1290, cy: 960, w: 700 }],
-              [modelnya + 12, { cx: 960, cy: 470, w: 1180 }],
+              [4, framing(OVERVIEW)],
+              [ada - 6, framing(TRUCK)],
+              [enam - 8, framing(TRUCK)],
+              [enam + 10, framing(STEPS)],
+              [modelnya - 10, framing(STEPS)],
+              [modelnya + 12, framing(TRUCK)],
             ],
             ASPECT,
           )}
           width={BROWSER.width}
+          fadeEdges={MOVE_FADE}
           style={BROWSER}
         >
           <Ring rect={D.render} progress={progress(frame, ada - 2, 12) * (1 - progress(frame, enam, 8))} pad={6} round={24} />

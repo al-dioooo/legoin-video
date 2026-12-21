@@ -3,14 +3,16 @@ import { LogoMark } from "../components/LogoMark";
 import { SceneShell } from "../components/SceneShell";
 import { Shot } from "../components/Shot";
 import { font } from "../fonts";
-import { camera, clickIn, progress } from "../motion";
+import { camera, clickIn, framing, progress } from "../motion";
 import { FPS } from "../timeline";
 import { color, duration, ease, outline, shadowOffset } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 import { Pile } from "./Pile";
 
 const BROWSER = { left: 250, top: 120, width: 1500 };
-const ASPECT = 1484 / 850;
+/** The whole hero, from the page top to the gutter above "Cara kerjanya". */
+const HERO = { x: 209, y: 0, w: 1502, h: 860 };
+const ASPECT = HERO.w / HERO.h;
 
 /**
  * Hybrid: the Legoin logo assembles while the pile slides out left, then the logo
@@ -33,19 +35,22 @@ export const Scene02: React.FC = () => {
   const logoY = interpolate(move, [0, 1], [520, 108]);
   const logoScale = interpolate(move, [0, 1], [1, 0.4]);
 
-  const view = camera(frame, [[moveAt + 10, { cx: 960, cy: 425, w: 1484 }], [255, { cx: 900, cy: 390, w: 1280 }]], ASPECT);
+  // The push-in scales the whole window, so the framing never crops the hero's text.
+  const pushIn = 1 + 0.04 * progress(frame, moveAt + 10, 255 - moveAt - 10, ease.inOut);
 
   return (
     <SceneShell>
       {pileOut < 1 ? <Pile frame={frame} offsetX={-1700 * pileOut} /> : null}
       <Shot
         capture="home"
-        view={view}
+        view={camera(frame, [[0, framing(HERO)]], ASPECT)}
         width={BROWSER.width}
         style={{
           left: BROWSER.left + (1 - slide) * 1500,
           top: BROWSER.top,
           opacity: frame >= moveAt ? 1 : 0,
+          transform: `scale(${pushIn})`,
+          transformOrigin: "50% 45%",
         }}
       />
       <div

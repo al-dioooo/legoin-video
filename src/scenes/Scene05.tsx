@@ -5,12 +5,17 @@ import { Piece, Shot } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
 import { detections, PHOTO } from "../data/scan";
 import { font } from "../fonts";
-import { camera, clickIn, progress } from "../motion";
+import { camera, clickIn, framing, progress } from "../motion";
 import { color, ease, hardShadow, outline, radius, shadowOffset } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const ASPECT = 1.5;
-const BROWSER = { left: 370, top: 28, width: 1180 };
+/**
+ * The results page from the badge row to the gutter under the eighth inventory row: the
+ * whole photo card, panel and tiles, with every edge on a gutter.
+ */
+const RESULTS = { x: 380, y: 240, w: 1160, h: 1000 };
+const ASPECT = RESULTS.w / RESULTS.h;
+const BROWSER = { left: 510, top: 28, width: 900 };
 const P = photoIn.results;
 const BOX_STAGGER = 3;
 
@@ -90,14 +95,19 @@ export const Scene05: React.FC = () => {
   const bump = 1 + 0.18 * Math.sin(Math.PI * progress(frame, sembilan - 2, 12, ease.outExpo));
   const metric = clickIn(frame, tiap, { drop: 36, rotate: -4 });
 
+  // The slow zoom scales the whole window toward the photo, so nothing is cropped.
+  const zoom = 1 + 0.05 * progress(frame, 8, 420, ease.inOut);
+  const scale = BROWSER.width / RESULTS.w;
+  const photoCenter = { x: (P.x + P.w / 2 - RESULTS.x) * scale, y: 40 + (P.y + P.h / 2 - RESULTS.y) * scale };
+
   return (
     <SceneShell>
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
         <Shot
           capture="results"
-          view={camera(frame, [[8, { cx: 1000, cy: 745, w: 1290 }], [420, { cx: 820, cy: 745, w: 1020 }]], ASPECT)}
+          view={camera(frame, [[0, framing(RESULTS)]], ASPECT)}
           width={BROWSER.width}
-          style={BROWSER}
+          style={{ ...BROWSER, transform: `scale(${zoom})`, transformOrigin: `${photoCenter.x}px ${photoCenter.y}px` }}
         >
           <Img
             src={staticFile(PHOTO.file)}
@@ -111,7 +121,7 @@ export const Scene05: React.FC = () => {
           })}
         </Shot>
       </div>
-      <div style={{ position: "absolute", left: 70, top: 300, ...metric }}>
+      <div style={{ position: "absolute", left: 90, top: 300, ...metric }}>
         <Sticker face="mono" size={40} rotate={0}>
           mAP@50 0,992
         </Sticker>
@@ -119,7 +129,7 @@ export const Scene05: React.FC = () => {
       <div
         style={{
           position: "absolute",
-          left: 1500,
+          left: 1460,
           top: 330,
           ...clickIn(frame, boxesAt - 6, { drop: 36, rotate: 3 }),
         }}

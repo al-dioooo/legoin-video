@@ -4,11 +4,14 @@ import { TopBrick } from "../components/Bricks";
 import { SceneShell } from "../components/SceneShell";
 import { Piece, Shot } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, progress } from "../motion";
+import { camera, clickIn, framing, MOVE_FADE, progress } from "../motion";
 import { color, ease, hardShadow, outline, radius, shadowOffset } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const ASPECT = 1.75;
+/** While building: title to "Coba ide lain". When ready: status line to the cards' end. */
+const BUILDING = { x: 380, y: 100, w: 1170, h: 590 };
+const READY = { x: 380, y: 270, w: 1170, h: 590 };
+const ASPECT = BUILDING.w / BUILDING.h;
 const BROWSER = { left: 70, top: 64, width: 1220 };
 const I = ui.ideas;
 /** A card with its hard shadow. */
@@ -81,21 +84,13 @@ export const Scene08: React.FC = () => {
   const pulse = 1 + 0.12 * Math.max(0, Math.sin(frame / 4.5));
 
   const pending = (i: number) => frame < cardAt[i]!;
-  // Close on the placeholders while they build, then back out as the taller cards land.
-  const view = camera(
-    frame,
-    [
-      [0, { cx: 960, cy: 372, w: 1180 }],
-      [kartunya - 6, { cx: 960, cy: 380, w: 1160 }],
-      [kartunya + 30, { cx: 960, cy: 575, w: 1160 }],
-    ],
-    ASPECT,
-  );
+  // The camera moves down to the taller cards as they land.
+  const view = camera(frame, [[kartunya - 6, framing(BUILDING)], [kartunya + 30, framing(READY)]], ASPECT);
 
   return (
     <SceneShell>
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
-        <Shot capture="ideasBuilding" view={view} width={BROWSER.width} style={BROWSER}>
+        <Shot capture="ideasBuilding" view={view} width={BROWSER.width} fadeEdges={MOVE_FADE} style={BROWSER}>
           {I.building.map((r, i) => (pending(i) ? <Piece key={r.x} rect={studsIcon(r)} style={{ transform: `scale(${pulse})`, transformOrigin: "50% 50%" }} /> : null))}
           {frame >= cardAt[0]! ? (
             <Piece
@@ -105,7 +100,7 @@ export const Scene08: React.FC = () => {
             />
           ) : null}
         </Shot>
-        <Shot capture="ideasFirst" view={view} width={BROWSER.width} style={{ ...BROWSER, opacity: toFirst * (1 - toReady) }}>
+        <Shot capture="ideasFirst" view={view} width={BROWSER.width} fadeEdges={MOVE_FADE} style={{ ...BROWSER, opacity: toFirst * (1 - toReady) }}>
           {I.building.slice(1).map((r, i) => (pending(i + 1) ? <Piece key={r.x} rect={studsIcon(r)} style={{ transform: `scale(${pulse})`, transformOrigin: "50% 50%" }} /> : null))}
           {I.ready.slice(1).map((r, i) =>
             frame >= cardAt[i + 1]! ? (
@@ -113,7 +108,7 @@ export const Scene08: React.FC = () => {
             ) : null,
           )}
         </Shot>
-        <Shot capture="ideasReady" view={view} width={BROWSER.width} style={{ ...BROWSER, opacity: toReady }} />
+        <Shot capture="ideasReady" view={view} width={BROWSER.width} fadeEdges={MOVE_FADE} style={{ ...BROWSER, opacity: toReady }} />
       </div>
 
       {/* The inset diagram on the right, drawn as ink. */}

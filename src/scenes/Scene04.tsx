@@ -3,13 +3,16 @@ import { photoIn, ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Cursor, PressedButton, Ring, Shot, useShotScale } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, press, progress } from "../motion";
+import { camera, clickIn, framing, MOVE_FADE, press, progress } from "../motion";
 import { color, duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
 const ASPECT = 0.705;
 const WIDTH = 700;
 const BROWSER = { left: (1920 - WIDTH) / 2 + 40, top: 30, width: WIDTH };
+
+/** 04's left column below the header: heading, photo and Pindai kepingan, with no text cut. */
+const PHOTO_STEP = { x: 391, y: 80, w: 705, h: 1000 };
 
 /** 05's camera, and the 04 camera that puts the photo exactly where 05 shows it. */
 const SCANNER = { cx: 772, cy: 525, w: 740 };
@@ -97,8 +100,9 @@ export const Scene04: React.FC = () => {
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
         <Shot
           capture="scanPhoto"
-          view={camera(frame, [[morph, { cx: 760, cy: 540, w: 762 }], [morph + morphLength, MATCHED]], ASPECT)}
+          view={camera(frame, [[morph, framing(PHOTO_STEP)], [morph + morphLength, MATCHED]], ASPECT)}
           width={BROWSER.width}
+          fadeEdges={frame > morph ? MOVE_FADE : 0}
           style={BROWSER}
         >
           <PressedButton face={button} pressed={pressed} />

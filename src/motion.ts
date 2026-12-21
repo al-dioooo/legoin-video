@@ -72,6 +72,16 @@ export const seconds = (s: number) => Math.round(s * FPS);
 /** A camera position on a capture: its center and visible width, in capture CSS px. */
 export type View = { cx: number; cy: number; w: number };
 
+/** Edge fade, in screen px, for camera moves that pass across text. */
+export const MOVE_FADE = 36;
+
+/** The camera position that shows exactly `rect` (a framing chosen on the page's gutters). */
+export const framing = (rect: { x: number; y: number; w: number; h: number }): View => ({
+  cx: rect.x + rect.w / 2,
+  cy: rect.y + rect.h / 2,
+  w: rect.w,
+});
+
 /** The capture rect a camera position shows at a fixed aspect ratio. */
 export const viewRect = ({ cx, cy, w }: View, aspect: number) => ({
   x: cx - w / 2,

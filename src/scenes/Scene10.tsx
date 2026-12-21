@@ -3,12 +3,14 @@ import { ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Piece, Ring, Shot } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, progress } from "../motion";
-import { duration } from "../tokens";
+import { camera, clickIn, framing, progress } from "../motion";
+import { duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const ASPECT = 1.6;
-const BROWSER = { left: 300, top: 70, width: 1320 };
+/** The title down to the gutter under the scan cards. */
+const HISTORY = { x: 370, y: 95, w: 1080, h: 885 };
+const ASPECT = HISTORY.w / HISTORY.h;
+const BROWSER = { left: 460, top: 60, width: 1000 };
 /** Scan cards with their hard shadow. */
 const CARDS = ui.history.cards.map((r) => ({ x: r.x - 2, y: r.y - 2, w: r.w + 12, h: r.h + 12 }));
 
@@ -25,10 +27,11 @@ export const Scene10: React.FC = () => {
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
         <Shot
           capture="history"
-          view={camera(frame, [[0, { cx: 905, cy: 500, w: 1250 }], [180, { cx: 905, cy: 528, w: 1230 }]], ASPECT)}
+          view={camera(frame, [[0, framing(HISTORY)]], ASPECT)}
           width={BROWSER.width}
           holes={frame < landed ? CARDS : undefined}
-          style={BROWSER}
+          // The slow drift up moves the whole window, so nothing is cropped.
+          style={{ ...BROWSER, top: BROWSER.top - 26 * progress(frame, 0, 180, ease.inOut) }}
         >
           {frame < landed
             ? CARDS.map((rect, i) => {

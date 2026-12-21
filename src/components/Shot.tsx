@@ -17,7 +17,8 @@ const BAR = 40;
  * capture's CSS pixels; animate it to pan and zoom. Children are placed in the same
  * capture coordinates, on top of the page: rings, cursors and pieces.
  * `holes` cut rects out of the page (showing the empty baseplate) so a Piece of the
- * same capture can click into them.
+ * same capture can click into them. Views rest with their edges in the page's gutters;
+ * `fadeEdges` (px) softens the edges for camera moves that must pass across text.
  */
 export const Shot: React.FC<{
   capture: CaptureName;
@@ -26,9 +27,10 @@ export const Shot: React.FC<{
   chrome?: Chrome;
   holes?: readonly Rect[];
   pageOpacity?: number;
+  fadeEdges?: number;
   style?: CSSProperties;
   children?: ReactNode;
-}> = ({ capture, view, width, chrome = "browser", holes, pageOpacity = 1, style, children }) => {
+}> = ({ capture, view, width, chrome = "browser", holes, pageOpacity = 1, fadeEdges = 0, style, children }) => {
   const cap = captures[capture];
   const scale = width / view.w;
   const height = view.h * scale;
@@ -44,6 +46,7 @@ export const Shot: React.FC<{
         backgroundColor: color.paper,
       }}
     >
+      <div style={{ position: "absolute", inset: 0, ...(fadeEdges > 0 ? edgeFade(fadeEdges) : {}) }}>
       <div
         style={{
           position: "absolute",
@@ -69,6 +72,7 @@ export const Shot: React.FC<{
           />
           {children}
         </ShotContext.Provider>
+      </div>
       </div>
     </div>
   );
@@ -145,6 +149,13 @@ const BrowserBar: React.FC<{ width: number }> = ({ width }) => (
     />
   </div>
 );
+
+/** Fades the content to the paper behind it over `px` at all four edges. */
+const edgeFade = (px: number): CSSProperties => {
+  const ramp = (side: string) => `linear-gradient(to ${side}, transparent, black ${px}px, black calc(100% - ${px}px), transparent)`;
+  const mask = `${ramp("right")}, ${ramp("bottom")}`;
+  return { maskImage: mask, WebkitMaskImage: mask, maskComposite: "intersect", WebkitMaskComposite: "source-in" };
+};
 
 /** An evenodd clip path: the whole page minus the holes. */
 const cutOut = (width: number, height: number, holes: readonly Rect[]) =>

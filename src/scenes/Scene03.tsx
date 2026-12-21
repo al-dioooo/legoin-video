@@ -3,12 +3,15 @@ import { ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Cursor, Piece, PressedButton, Ring, Shot } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, press, progress } from "../motion";
+import { camera, clickIn, framing, press, progress } from "../motion";
 import { duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
 const BROWSER = { left: 335, top: 96, width: 1250 };
 const ASPECT = 1.4;
+/** Framings on the pages' gutters: below the header, above the footer. */
+const LOGIN = { x: 484, y: 90, w: 952, h: 680 };
+const SCAN_START = { x: 333.5, y: 95, w: 1253, h: 895 };
 /** Tip cards with their 5 px hard shadow. */
 const TIPS = ui.scanStart.tips.map((r) => ({ x: r.x - 2, y: r.y - 2, w: r.w + 10, h: r.h + 10 }));
 
@@ -30,7 +33,7 @@ export const Scene03: React.FC = () => {
   return (
     <SceneShell>
       <div style={{ position: "absolute", inset: 0, ...entrance }}>
-        <Shot capture="login" view={camera(frame, [[0, { cx: 960, cy: 420, w: 980 }]], ASPECT)} width={BROWSER.width} style={BROWSER}>
+        <Shot capture="login" view={camera(frame, [[0, framing(LOGIN)]], ASPECT)} width={BROWSER.width} style={BROWSER}>
           <PressedButton face={{ x: 761, y: 547, w: 398, h: 51 }} pressed={pressed} />
           <Ring rect={masuk} progress={progress(frame, click - 12, duration.click)} round={27} />
           <Cursor
@@ -42,7 +45,7 @@ export const Scene03: React.FC = () => {
         </Shot>
         <Shot
           capture="scanStart"
-          view={camera(frame, [[lalu, { cx: 935, cy: 545, w: 1270 }], [240, { cx: 990, cy: 560, w: 1180 }]], ASPECT)}
+          view={camera(frame, [[0, framing(SCAN_START)]], ASPECT)}
           width={BROWSER.width}
           holes={TIPS}
           style={{ ...BROWSER, opacity: fade }}

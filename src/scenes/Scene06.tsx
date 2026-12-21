@@ -3,12 +3,19 @@ import { ui } from "../captures";
 import { SceneShell } from "../components/SceneShell";
 import { Piece, Ring, Shot } from "../components/Shot";
 import { Sticker } from "../components/Sticker";
-import { camera, clickIn, progress } from "../motion";
+import { camera, clickIn, framing, MOVE_FADE, progress } from "../motion";
 import { color, duration, ease, motion } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
-const ASPECT = 1.6;
-const BROWSER = { left: 250, top: 72, width: 1420 };
+/**
+ * Two framings on the results page's gutters. The first ends between the inventory's
+ * first rows and clear of every box label; the second starts under the panel and ends
+ * under the eleventh tile row.
+ */
+const SELECTED = { x: 380, y: 100, w: 1160, h: 700 };
+const INVENTORY = { x: 375, y: 595, w: 1173, h: 708 };
+const ASPECT = SELECTED.w / SELECTED.h;
+const BROWSER = { left: 310, top: 70, width: 1300 };
 const R = ui.results;
 /** The selected-piece panel with its hard shadow. */
 const PANEL = { x: R.panel.x - 2, y: R.panel.y - 2, w: R.panel.w + 12, h: R.panel.h + 12 };
@@ -33,16 +40,9 @@ export const Scene06: React.FC = () => {
       <div style={{ position: "absolute", inset: 0, ...clickIn(frame, 0, { drop: 24 }) }}>
         <Shot
           capture="results"
-          view={camera(
-            frame,
-            [
-              [0, { cx: 905, cy: 405, w: 1250 }],
-              [inventori - 2, { cx: 905, cy: 420, w: 1220 }],
-              [inventori + 22, { cx: 1180, cy: 880, w: 1000 }],
-            ],
-            ASPECT,
-          )}
+          view={camera(frame, [[inventori - 2, framing(SELECTED)], [inventori + 22, framing(INVENTORY)]], ASPECT)}
           width={BROWSER.width}
+          fadeEdges={MOVE_FADE}
           holes={frame < pilih + 4 ? [PANEL] : undefined}
           style={BROWSER}
         >
