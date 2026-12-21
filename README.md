@@ -47,6 +47,17 @@ The `voSource` prop (`VO_SOURCE` for the render scripts) picks the VO:
 
 Each clip starts 0.3 s into its scene. Recorded files start at the scene's first frame, since they carry 0.3 s of room tone. There's no music yet: `public/music/` and the `music` and `musicVolume` props are a muted slot.
 
+## Render
+
+```sh
+pnpm render:draft                                            # out/legoin-demo-draft.mp4 with tts-ardi
+VO_SOURCE=recorded pnpm render:draft out/legoin-demo.mp4     # another VO source or file
+pnpm stills                                                  # review/stills/NN-<slug>.png, each scene's midpoint
+pnpm stills 5@3.2 9@7 --out=/tmp/stills                      # given scenes at given seconds in
+```
+
+The draft is H.264 at CRF 18 with AAC audio, 1920×1080 at 30 fps, 108.5 s. `out/` is gitignored; `review/stills/` is committed for review. Both scripts bundle once with `@remotion/bundler` and render with `@remotion/renderer`, using at most 6 browser tabs (`CONCURRENCY` lowers it). On the shared host, run them under `flock /tmp/gdgoc-heavy.lock`.
+
 ## Related repositories
 
 - [legoin-web](https://github.com/al-dioooo/legoin-web): the web app.
