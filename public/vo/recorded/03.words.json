@@ -1,0 +1,102 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Masuk dulu ke akunmu. Lalu sebar kepingan di meja polos, saling berjauhan, dan foto dari atas.",
+ "words": [
+  {
+   "text": "Masuk",
+   "start": 0.66,
+   "end": 0.76,
+   "probability": 0.54
+  },
+  {
+   "text": "dulu",
+   "start": 0.76,
+   "end": 1.0,
+   "probability": 0.979
+  },
+  {
+   "text": "ke",
+   "start": 1.0,
+   "end": 1.16,
+   "probability": 0.982
+  },
+  {
+   "text": "akunmu.",
+   "start": 1.16,
+   "end": 1.76,
+   "probability": 0.73
+  },
+  {
+   "text": "Lalu",
+   "start": 2.04,
+   "end": 2.3,
+   "probability": 0.844
+  },
+  {
+   "text": "sebar",
+   "start": 2.3,
+   "end": 2.58,
+   "probability": 0.965
+  },
+  {
+   "text": "kepingan",
+   "start": 2.58,
+   "end": 3.04,
+   "probability": 0.725
+  },
+  {
+   "text": "di",
+   "start": 3.04,
+   "end": 3.16,
+   "probability": 0.979
+  },
+  {
+   "text": "meja",
+   "start": 3.16,
+   "end": 3.44,
+   "probability": 0.943
+  },
+  {
+   "text": "polos,",
+   "start": 3.44,
+   "end": 3.98,
+   "probability": 0.71
+  },
+  {
+   "text": "saling",
+   "start": 4.42,
+   "end": 4.68,
+   "probability": 0.629
+  },
+  {
+   "text": "berjauhan,",
+   "start": 4.68,
+   "end": 5.4,
+   "probability": 0.907
+  },
+  {
+   "text": "dan",
+   "start": 5.58,
+   "end": 5.7,
+   "probability": 0.781
+  },
+  {
+   "text": "foto",
+   "start": 5.7,
+   "end": 6.04,
+   "probability": 0.986
+  },
+  {
+   "text": "dari",
+   "start": 6.04,
+   "end": 6.3,
+   "probability": 0.994
+  },
+  {
+   "text": "atas.",
+   "start": 6.3,
+   "end": 6.76,
+   "probability": 0.958
+  }
+ ]
+}

@@ -1,16 +1,17 @@
-// The draft render: H.264 at CRF 18 with AAC audio.
+// The review render: H.264 High at CRF 16 (x264 preset slow), yuv420p, with AAC at 256 kb/s
+// from the 48 kHz mix.
 //
-//   pnpm render:draft                                  out/legoin-demo-draft.mp4, tts-ardi
-//   VO_SOURCE=tts-gadis pnpm render:draft out/x.mp4    another voice or file
+//   pnpm render:draft                                  out/legoin-demo.mp4, recorded VO
+//   VO_SOURCE=tts-ardi pnpm render:draft out/x.mp4     another voice or file
 //
 // On a shared host, run it under a lock: flock /tmp/gdgoc-heavy.lock pnpm render:draft.
-// CONCURRENCY (default and maximum 6) sets the browser tabs.
+// CONCURRENCY (default 6, at most 12) sets the browser tabs.
 import { mkdirSync } from "node:fs";
 import path from "node:path";
 import { renderMedia } from "@remotion/renderer";
 import { CONCURRENCY, prepare, root } from "./remotion.mjs";
 
-const output = path.resolve(root, process.argv[2] ?? "out/legoin-demo-draft.mp4");
+const output = path.resolve(root, process.argv[2] ?? "out/legoin-demo.mp4");
 mkdirSync(path.dirname(output), { recursive: true });
 
 const { serveUrl, composition, inputProps } = await prepare();
@@ -20,9 +21,11 @@ await renderMedia({
   composition,
   inputProps,
   codec: "h264",
-  crf: 18,
-  audioCodec: "aac",
+  crf: 16,
+  x264Preset: "slow",
   pixelFormat: "yuv420p",
+  audioCodec: "aac",
+  audioBitrate: "256k",
   concurrency: CONCURRENCY,
   outputLocation: output,
   onProgress: ({ progress }) => {

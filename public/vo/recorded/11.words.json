@@ -1,0 +1,114 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Legoin. Rakit dari kepingan yang kamu punya. Dibuat oleh Kelompok Lima, Visual Komputer Cerdas, Sekolah Vokasi IPB University.",
+ "words": [
+  {
+   "text": "Legoin.",
+   "start": 0.58,
+   "end": 1.02,
+   "probability": 0.22
+  },
+  {
+   "text": "Rakit",
+   "start": 1.6,
+   "end": 1.74,
+   "probability": 0.528
+  },
+  {
+   "text": "dari",
+   "start": 1.74,
+   "end": 1.96,
+   "probability": 0.991
+  },
+  {
+   "text": "kepingan",
+   "start": 1.96,
+   "end": 2.48,
+   "probability": 0.962
+  },
+  {
+   "text": "yang",
+   "start": 2.48,
+   "end": 2.62,
+   "probability": 0.978
+  },
+  {
+   "text": "kamu",
+   "start": 2.62,
+   "end": 2.94,
+   "probability": 0.936
+  },
+  {
+   "text": "punya.",
+   "start": 2.94,
+   "end": 3.34,
+   "probability": 0.672
+  },
+  {
+   "text": "Dibuat",
+   "start": 3.8,
+   "end": 4.2,
+   "probability": 0.953
+  },
+  {
+   "text": "oleh",
+   "start": 4.2,
+   "end": 4.56,
+   "probability": 0.995
+  },
+  {
+   "text": "Kelompok",
+   "start": 4.56,
+   "end": 5.08,
+   "probability": 0.776
+  },
+  {
+   "text": "Lima,",
+   "start": 5.08,
+   "end": 5.62,
+   "probability": 0.152
+  },
+  {
+   "text": "Visual",
+   "start": 6.08,
+   "end": 6.16,
+   "probability": 0.965
+  },
+  {
+   "text": "Komputer",
+   "start": 6.16,
+   "end": 6.72,
+   "probability": 0.819
+  },
+  {
+   "text": "Cerdas,",
+   "start": 6.72,
+   "end": 7.5,
+   "probability": 0.977
+  },
+  {
+   "text": "Sekolah",
+   "start": 8.06,
+   "end": 8.32,
+   "probability": 0.994
+  },
+  {
+   "text": "Vokasi",
+   "start": 8.32,
+   "end": 8.84,
+   "probability": 0.917
+  },
+  {
+   "text": "IPB",
+   "start": 8.84,
+   "end": 9.72,
+   "probability": 0.539
+  },
+  {
+   "text": "University.",
+   "start": 9.72,
+   "end": 10.24,
+   "probability": 0.953
+  }
+ ]
+}

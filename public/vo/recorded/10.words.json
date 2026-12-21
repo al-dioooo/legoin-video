@@ -1,0 +1,90 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Semua hasil pindai dan idemu tersimpan di akunmu, bisa dibuka dari perangkat mana pun.",
+ "words": [
+  {
+   "text": "Semua",
+   "start": 0.54,
+   "end": 0.7,
+   "probability": 0.54
+  },
+  {
+   "text": "hasil",
+   "start": 0.7,
+   "end": 1.1,
+   "probability": 0.999
+  },
+  {
+   "text": "pindai",
+   "start": 1.1,
+   "end": 1.5,
+   "probability": 0.912
+  },
+  {
+   "text": "dan",
+   "start": 1.5,
+   "end": 1.68,
+   "probability": 0.985
+  },
+  {
+   "text": "idemu",
+   "start": 1.68,
+   "end": 2.16,
+   "probability": 0.624
+  },
+  {
+   "text": "tersimpan",
+   "start": 2.16,
+   "end": 3.04,
+   "probability": 0.935
+  },
+  {
+   "text": "di",
+   "start": 3.04,
+   "end": 3.18,
+   "probability": 0.998
+  },
+  {
+   "text": "akunmu,",
+   "start": 3.18,
+   "end": 3.7,
+   "probability": 0.778
+  },
+  {
+   "text": "bisa",
+   "start": 4.12,
+   "end": 4.36,
+   "probability": 0.206
+  },
+  {
+   "text": "dibuka",
+   "start": 4.36,
+   "end": 4.88,
+   "probability": 0.995
+  },
+  {
+   "text": "dari",
+   "start": 4.88,
+   "end": 5.42,
+   "probability": 0.962
+  },
+  {
+   "text": "perangkat",
+   "start": 5.42,
+   "end": 5.82,
+   "probability": 0.973
+  },
+  {
+   "text": "mana",
+   "start": 5.82,
+   "end": 5.96,
+   "probability": 0.089
+  },
+  {
+   "text": "pun.",
+   "start": 5.96,
+   "end": 6.48,
+   "probability": 0.899
+  }
+ ]
+}

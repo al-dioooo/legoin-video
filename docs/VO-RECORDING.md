@@ -2,6 +2,16 @@
 
 > **English note:** This is the brief for the person recording the Bahasa Indonesia voiceover. It covers the script per scene with its time budget, tone and pace, the file format (48 kHz, 24-bit, mono WAV, one `NN.wav` per scene with about 0.3 s of room tone at each end), and how to hand the files over. Until the recording arrives, the draft uses Edge neural TTS (`tts-ardi`). To use the recording, put the files in `public/vo/recorded/` and render with `VO_SOURCE=recorded`.
 
+> **Received 2026-12-22.** The recording arrived as 11 AAC `.m4a` files, 48 kHz stereo (the channels nearly identical), not the WAVs asked for below.
+> - **Levels:** peak-normalised to about 0 dBFS, around −14.6 LUFS, with a noise floor of about −43 dBFS (rumble and a start click).
+> - **Timing:** 1.1–3.0 s of silence before the first word, and in 03 and 05 the speech runs to within 10–60 ms of the file's end.
+>
+> `pnpm vo:prepare` turns them into the clips the video plays, without touching the originals:
+> - downmix to mono, drop the click, high-pass at 80 Hz, and denoise (DeepFilterNet3 at 12 dB, plus a −12 dB expander on the pauses);
+> - trim to 0.3 s of room tone, cap pauses at 0.4 s, and normalise to −16 LUFS with true peak ≤ −1.5 dBTP.
+>
+> `pnpm vo:align` times every word, and scenes that needed it grew. The video now runs 1:55.5, so the time limits below are the old ones. The brief itself is unchanged.
+
 Terima kasih sudah mau mengisi suara! Video ini berdurasi **1:48,5** dan terdiri dari 11 adegan. Setiap adegan punya satu kalimat VO, direkam sebagai satu file.
 
 ## Naskah per adegan

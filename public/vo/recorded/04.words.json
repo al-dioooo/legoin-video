@@ -1,0 +1,90 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Unggah fotonya, tekan Pindai kepingan. Legoin mencari kepingan, mengenali jenis part, lalu membaca warnanya.",
+ "words": [
+  {
+   "text": "Unggah",
+   "start": 0.3,
+   "end": 0.68,
+   "probability": 0.666
+  },
+  {
+   "text": "fotonya,",
+   "start": 0.68,
+   "end": 1.42,
+   "probability": 0.858
+  },
+  {
+   "text": "tekan",
+   "start": 1.92,
+   "end": 2.26,
+   "probability": 0.655
+  },
+  {
+   "text": "Pindai",
+   "start": 2.26,
+   "end": 2.7,
+   "probability": 0.437
+  },
+  {
+   "text": "kepingan.",
+   "start": 2.7,
+   "end": 3.26,
+   "probability": 0.517
+  },
+  {
+   "text": "Legoin",
+   "start": 3.92,
+   "end": 4.14,
+   "probability": 0.628
+  },
+  {
+   "text": "mencari",
+   "start": 4.14,
+   "end": 4.56,
+   "probability": 0.968
+  },
+  {
+   "text": "kepingan,",
+   "start": 4.56,
+   "end": 5.2,
+   "probability": 0.921
+  },
+  {
+   "text": "mengenali",
+   "start": 5.52,
+   "end": 5.84,
+   "probability": 0.984
+  },
+  {
+   "text": "jenis",
+   "start": 5.84,
+   "end": 6.18,
+   "probability": 0.997
+  },
+  {
+   "text": "part,",
+   "start": 6.18,
+   "end": 6.54,
+   "probability": 0.876
+  },
+  {
+   "text": "lalu",
+   "start": 6.94,
+   "end": 7.1,
+   "probability": 0.98
+  },
+  {
+   "text": "membaca",
+   "start": 7.1,
+   "end": 7.56,
+   "probability": 0.996
+  },
+  {
+   "text": "warnanya.",
+   "start": 7.56,
+   "end": 8.18,
+   "probability": 0.762
+  }
+ ]
+}

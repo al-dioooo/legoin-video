@@ -1,0 +1,192 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Di balik layar ada tiga tahap. Yolo sebelas en menemukan tiap kepingan, Mobile-net vi tiga mengenali jenis part-nya, dan Kei-mins membaca warnanya. Di foto ini, Legoin menemukan dua puluh sembilan kepingan.",
+ "words": [
+  {
+   "text": "Di",
+   "start": 0.44,
+   "end": 0.44,
+   "probability": 0.022
+  },
+  {
+   "text": "balik",
+   "start": 0.44,
+   "end": 0.76,
+   "probability": 0.989
+  },
+  {
+   "text": "layar",
+   "start": 0.76,
+   "end": 1.24,
+   "probability": 0.994
+  },
+  {
+   "text": "ada",
+   "start": 1.24,
+   "end": 1.64,
+   "probability": 0.537
+  },
+  {
+   "text": "tiga",
+   "start": 1.64,
+   "end": 1.92,
+   "probability": 0.729
+  },
+  {
+   "text": "tahap.",
+   "start": 1.92,
+   "end": 2.24,
+   "probability": 0.776
+  },
+  {
+   "text": "Yolo",
+   "start": 2.76,
+   "end": 2.98,
+   "probability": 0.616
+  },
+  {
+   "text": "sebelas",
+   "start": 2.98,
+   "end": 3.52,
+   "probability": 0.0
+  },
+  {
+   "text": "en",
+   "start": 3.52,
+   "end": 3.92,
+   "probability": 0.0
+  },
+  {
+   "text": "menemukan",
+   "start": 3.92,
+   "end": 4.38,
+   "probability": 0.661
+  },
+  {
+   "text": "tiap",
+   "start": 4.38,
+   "end": 4.74,
+   "probability": 0.865
+  },
+  {
+   "text": "kepingan,",
+   "start": 4.74,
+   "end": 4.84,
+   "probability": 0.78
+  },
+  {
+   "text": "Mobile-net",
+   "start": 5.66,
+   "end": 6.6,
+   "probability": 0.151
+  },
+  {
+   "text": "vi",
+   "start": 6.6,
+   "end": 6.8,
+   "probability": 0.0
+  },
+  {
+   "text": "tiga",
+   "start": 6.8,
+   "end": 7.2,
+   "probability": 0.001
+  },
+  {
+   "text": "mengenali",
+   "start": 7.2,
+   "end": 8.02,
+   "probability": 0.956
+  },
+  {
+   "text": "jenis",
+   "start": 8.02,
+   "end": 8.42,
+   "probability": 0.945
+  },
+  {
+   "text": "part-nya,",
+   "start": 8.42,
+   "end": 8.86,
+   "probability": 0.657
+  },
+  {
+   "text": "dan",
+   "start": 9.32,
+   "end": 9.46,
+   "probability": 0.452
+  },
+  {
+   "text": "Kei-mins",
+   "start": 9.46,
+   "end": 10.0,
+   "probability": 0.226
+  },
+  {
+   "text": "membaca",
+   "start": 10.0,
+   "end": 10.5,
+   "probability": 0.971
+  },
+  {
+   "text": "warnanya.",
+   "start": 10.5,
+   "end": 11.06,
+   "probability": 0.967
+  },
+  {
+   "text": "Di",
+   "start": 11.46,
+   "end": 11.58,
+   "probability": 0.905
+  },
+  {
+   "text": "foto",
+   "start": 11.58,
+   "end": 11.82,
+   "probability": 0.995
+  },
+  {
+   "text": "ini,",
+   "start": 11.82,
+   "end": 12.3,
+   "probability": 0.864
+  },
+  {
+   "text": "Legoin",
+   "start": 12.62,
+   "end": 13.1,
+   "probability": 0.254
+  },
+  {
+   "text": "menemukan",
+   "start": 13.1,
+   "end": 13.76,
+   "probability": 0.964
+  },
+  {
+   "text": "dua",
+   "start": 13.76,
+   "end": 14.04,
+   "probability": 0.022
+  },
+  {
+   "text": "puluh",
+   "start": 14.04,
+   "end": 14.38,
+   "probability": 0.99
+  },
+  {
+   "text": "sembilan",
+   "start": 14.38,
+   "end": 14.74,
+   "probability": 0.982
+  },
+  {
+   "text": "kepingan.",
+   "start": 14.74,
+   "end": 15.38,
+   "probability": 0.957
+  }
+ ]
+}

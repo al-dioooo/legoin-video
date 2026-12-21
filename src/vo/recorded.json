@@ -1,0 +1,1081 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "clips": {
+  "10": {
+   "file": "vo/recorded/10.wav",
+   "duration": 6.78,
+   "words": [
+    {
+     "text": "Semua",
+     "start": 0.28,
+     "end": 0.7
+    },
+    {
+     "text": "hasil",
+     "start": 0.7,
+     "end": 1.1
+    },
+    {
+     "text": "pindai",
+     "start": 1.1,
+     "end": 1.5
+    },
+    {
+     "text": "dan",
+     "start": 1.5,
+     "end": 1.68
+    },
+    {
+     "text": "idemu",
+     "start": 1.68,
+     "end": 2.16
+    },
+    {
+     "text": "tersimpan",
+     "start": 2.16,
+     "end": 3.04
+    },
+    {
+     "text": "di",
+     "start": 3.04,
+     "end": 3.18
+    },
+    {
+     "text": "akunmu,",
+     "start": 3.18,
+     "end": 3.7
+    },
+    {
+     "text": "bisa",
+     "start": 4.12,
+     "end": 4.36
+    },
+    {
+     "text": "dibuka",
+     "start": 4.36,
+     "end": 4.88
+    },
+    {
+     "text": "dari",
+     "start": 4.88,
+     "end": 5.42
+    },
+    {
+     "text": "perangkat",
+     "start": 5.42,
+     "end": 5.82
+    },
+    {
+     "text": "mana",
+     "start": 5.82,
+     "end": 5.96
+    },
+    {
+     "text": "pun.",
+     "start": 5.96,
+     "end": 6.48
+    }
+   ]
+  },
+  "11": {
+   "file": "vo/recorded/11.wav",
+   "duration": 10.88,
+   "words": [
+    {
+     "text": "Legoin.",
+     "start": 0.28,
+     "end": 1.02
+    },
+    {
+     "text": "Rakit",
+     "start": 1.6,
+     "end": 1.74
+    },
+    {
+     "text": "dari",
+     "start": 1.74,
+     "end": 1.96
+    },
+    {
+     "text": "kepingan",
+     "start": 1.96,
+     "end": 2.48
+    },
+    {
+     "text": "yang",
+     "start": 2.48,
+     "end": 2.62
+    },
+    {
+     "text": "kamu",
+     "start": 2.62,
+     "end": 2.94
+    },
+    {
+     "text": "punya.",
+     "start": 2.94,
+     "end": 3.34
+    },
+    {
+     "text": "Dibuat",
+     "start": 3.8,
+     "end": 4.2
+    },
+    {
+     "text": "oleh",
+     "start": 4.2,
+     "end": 4.56
+    },
+    {
+     "text": "Kelompok",
+     "start": 4.56,
+     "end": 5.08
+    },
+    {
+     "text": "Lima,",
+     "start": 5.08,
+     "end": 5.62
+    },
+    {
+     "text": "Visual",
+     "start": 6.08,
+     "end": 6.16
+    },
+    {
+     "text": "Komputer",
+     "start": 6.16,
+     "end": 6.72
+    },
+    {
+     "text": "Cerdas,",
+     "start": 6.72,
+     "end": 7.5
+    },
+    {
+     "text": "Sekolah",
+     "start": 8.06,
+     "end": 8.32
+    },
+    {
+     "text": "Vokasi",
+     "start": 8.32,
+     "end": 8.84
+    },
+    {
+     "text": "IPB",
+     "start": 8.84,
+     "end": 9.72
+    },
+    {
+     "text": "University.",
+     "start": 9.72,
+     "end": 10.24
+    }
+   ]
+  },
+  "01": {
+   "file": "vo/recorded/01.wav",
+   "duration": 7.96,
+   "words": [
+    {
+     "text": "Kepingan",
+     "start": 0.3,
+     "end": 0.8
+    },
+    {
+     "text": "LEGO",
+     "start": 0.8,
+     "end": 1.16
+    },
+    {
+     "text": "dari",
+     "start": 1.16,
+     "end": 1.88
+    },
+    {
+     "text": "banyak",
+     "start": 1.88,
+     "end": 2.26
+    },
+    {
+     "text": "set,",
+     "start": 2.26,
+     "end": 2.56
+    },
+    {
+     "text": "campur",
+     "start": 3,
+     "end": 3.5
+    },
+    {
+     "text": "jadi",
+     "start": 3.5,
+     "end": 3.74
+    },
+    {
+     "text": "satu.",
+     "start": 3.74,
+     "end": 4.04
+    },
+    {
+     "text": "Mau",
+     "start": 4.6,
+     "end": 4.72
+    },
+    {
+     "text": "merakit",
+     "start": 4.72,
+     "end": 5.16
+    },
+    {
+     "text": "apa,",
+     "start": 5.16,
+     "end": 5.72
+    },
+    {
+     "text": "ya?",
+     "start": 5.72,
+     "end": 5.86
+    },
+    {
+     "text": "Bingung",
+     "start": 6.28,
+     "end": 6.62
+    },
+    {
+     "text": "mulainya",
+     "start": 6.62,
+     "end": 7.16
+    },
+    {
+     "text": "dari",
+     "start": 7.16,
+     "end": 7.3
+    },
+    {
+     "text": "mana.",
+     "start": 7.3,
+     "end": 7.68
+    }
+   ]
+  },
+  "02": {
+   "file": "vo/recorded/02.wav",
+   "duration": 6.92,
+   "words": [
+    {
+     "text": "Kenalin,",
+     "start": 0.29,
+     "end": 1
+    },
+    {
+     "text": "Legoin.",
+     "start": 1.3,
+     "end": 1.72
+    },
+    {
+     "text": "Cukup",
+     "start": 2.1,
+     "end": 2.3
+    },
+    {
+     "text": "satu",
+     "start": 2.3,
+     "end": 2.48
+    },
+    {
+     "text": "foto,",
+     "start": 2.48,
+     "end": 2.98
+    },
+    {
+     "text": "Legoin",
+     "start": 3.34,
+     "end": 3.72
+    },
+    {
+     "text": "mengenali",
+     "start": 3.72,
+     "end": 4.16
+    },
+    {
+     "text": "kepinganmu,",
+     "start": 4.16,
+     "end": 4.86
+    },
+    {
+     "text": "lalu",
+     "start": 5.04,
+     "end": 5.28
+    },
+    {
+     "text": "memberi",
+     "start": 5.28,
+     "end": 5.7
+    },
+    {
+     "text": "tiga",
+     "start": 5.72,
+     "end": 5.92
+    },
+    {
+     "text": "ide",
+     "start": 5.92,
+     "end": 6.1
+    },
+    {
+     "text": "rakitan.",
+     "start": 6.1,
+     "end": 6.28
+    }
+   ]
+  },
+  "03": {
+   "file": "vo/recorded/03.wav",
+   "duration": 6.98,
+   "words": [
+    {
+     "text": "Masuk",
+     "start": 0.29,
+     "end": 0.76
+    },
+    {
+     "text": "dulu",
+     "start": 0.76,
+     "end": 1
+    },
+    {
+     "text": "ke",
+     "start": 1,
+     "end": 1.16
+    },
+    {
+     "text": "akunmu.",
+     "start": 1.16,
+     "end": 1.76
+    },
+    {
+     "text": "Lalu",
+     "start": 2.04,
+     "end": 2.3
+    },
+    {
+     "text": "sebar",
+     "start": 2.3,
+     "end": 2.58
+    },
+    {
+     "text": "kepingan",
+     "start": 2.58,
+     "end": 3.04
+    },
+    {
+     "text": "di",
+     "start": 3.04,
+     "end": 3.16
+    },
+    {
+     "text": "meja",
+     "start": 3.16,
+     "end": 3.44
+    },
+    {
+     "text": "polos,",
+     "start": 3.44,
+     "end": 3.98
+    },
+    {
+     "text": "saling",
+     "start": 4.42,
+     "end": 4.68
+    },
+    {
+     "text": "berjauhan,",
+     "start": 4.68,
+     "end": 5.4
+    },
+    {
+     "text": "dan",
+     "start": 5.58,
+     "end": 5.7
+    },
+    {
+     "text": "foto",
+     "start": 5.7,
+     "end": 6.04
+    },
+    {
+     "text": "dari",
+     "start": 6.04,
+     "end": 6.3
+    },
+    {
+     "text": "atas.",
+     "start": 6.3,
+     "end": 6.76
+    }
+   ]
+  },
+  "04": {
+   "file": "vo/recorded/04.wav",
+   "duration": 8.46,
+   "words": [
+    {
+     "text": "Unggah",
+     "start": 0.3,
+     "end": 0.68
+    },
+    {
+     "text": "fotonya,",
+     "start": 0.68,
+     "end": 1.42
+    },
+    {
+     "text": "tekan",
+     "start": 1.92,
+     "end": 2.26
+    },
+    {
+     "text": "Pindai",
+     "start": 2.26,
+     "end": 2.7
+    },
+    {
+     "text": "kepingan.",
+     "start": 2.7,
+     "end": 3.26
+    },
+    {
+     "text": "Legoin",
+     "start": 3.92,
+     "end": 4.14
+    },
+    {
+     "text": "mencari",
+     "start": 4.14,
+     "end": 4.56
+    },
+    {
+     "text": "kepingan,",
+     "start": 4.56,
+     "end": 5.2
+    },
+    {
+     "text": "mengenali",
+     "start": 5.52,
+     "end": 5.84
+    },
+    {
+     "text": "jenis",
+     "start": 5.84,
+     "end": 6.18
+    },
+    {
+     "text": "part,",
+     "start": 6.18,
+     "end": 6.54
+    },
+    {
+     "text": "lalu",
+     "start": 6.94,
+     "end": 7.1
+    },
+    {
+     "text": "membaca",
+     "start": 7.1,
+     "end": 7.56
+    },
+    {
+     "text": "warnanya.",
+     "start": 7.56,
+     "end": 8.18
+    }
+   ]
+  },
+  "05": {
+   "file": "vo/recorded/05.wav",
+   "duration": 15.64,
+   "words": [
+    {
+     "text": "Di",
+     "start": 0.3,
+     "end": 0.44
+    },
+    {
+     "text": "balik",
+     "start": 0.44,
+     "end": 0.76
+    },
+    {
+     "text": "layar",
+     "start": 0.76,
+     "end": 1.24
+    },
+    {
+     "text": "ada",
+     "start": 1.24,
+     "end": 1.64
+    },
+    {
+     "text": "tiga",
+     "start": 1.64,
+     "end": 1.92
+    },
+    {
+     "text": "tahap.",
+     "start": 1.92,
+     "end": 2.24
+    },
+    {
+     "text": "Yolo",
+     "start": 2.76,
+     "end": 2.98
+    },
+    {
+     "text": "sebelas",
+     "start": 2.98,
+     "end": 3.52
+    },
+    {
+     "text": "en",
+     "start": 3.52,
+     "end": 3.92
+    },
+    {
+     "text": "menemukan",
+     "start": 3.92,
+     "end": 4.38
+    },
+    {
+     "text": "tiap",
+     "start": 4.38,
+     "end": 4.74
+    },
+    {
+     "text": "kepingan,",
+     "start": 4.74,
+     "end": 4.84
+    },
+    {
+     "text": "Mobile-net",
+     "start": 5.66,
+     "end": 6.6
+    },
+    {
+     "text": "vi",
+     "start": 6.6,
+     "end": 6.8
+    },
+    {
+     "text": "tiga",
+     "start": 6.8,
+     "end": 7.2
+    },
+    {
+     "text": "mengenali",
+     "start": 7.2,
+     "end": 8.02
+    },
+    {
+     "text": "jenis",
+     "start": 8.02,
+     "end": 8.42
+    },
+    {
+     "text": "part-nya,",
+     "start": 8.42,
+     "end": 8.86
+    },
+    {
+     "text": "dan",
+     "start": 9.32,
+     "end": 9.46
+    },
+    {
+     "text": "Kei-mins",
+     "start": 9.46,
+     "end": 10
+    },
+    {
+     "text": "membaca",
+     "start": 10,
+     "end": 10.5
+    },
+    {
+     "text": "warnanya.",
+     "start": 10.5,
+     "end": 11.06
+    },
+    {
+     "text": "Di",
+     "start": 11.46,
+     "end": 11.58
+    },
+    {
+     "text": "foto",
+     "start": 11.58,
+     "end": 11.82
+    },
+    {
+     "text": "ini,",
+     "start": 11.82,
+     "end": 12.3
+    },
+    {
+     "text": "Legoin",
+     "start": 12.62,
+     "end": 13.1
+    },
+    {
+     "text": "menemukan",
+     "start": 13.1,
+     "end": 13.76
+    },
+    {
+     "text": "dua",
+     "start": 13.76,
+     "end": 14.04
+    },
+    {
+     "text": "puluh",
+     "start": 14.04,
+     "end": 14.38
+    },
+    {
+     "text": "sembilan",
+     "start": 14.38,
+     "end": 14.74
+    },
+    {
+     "text": "kepingan.",
+     "start": 14.74,
+     "end": 15.38
+    }
+   ]
+  },
+  "06": {
+   "file": "vo/recorded/06.wav",
+   "duration": 9.84,
+   "words": [
+    {
+     "text": "Kepingan",
+     "start": 0.26,
+     "end": 0.8
+    },
+    {
+     "text": "yang",
+     "start": 0.8,
+     "end": 0.94
+    },
+    {
+     "text": "belum",
+     "start": 0.94,
+     "end": 1.18
+    },
+    {
+     "text": "meyakinkan",
+     "start": 1.18,
+     "end": 1.98
+    },
+    {
+     "text": "ditandai",
+     "start": 1.98,
+     "end": 2.84
+    },
+    {
+     "text": "perlu",
+     "start": 2.84,
+     "end": 3.16
+    },
+    {
+     "text": "dicek.",
+     "start": 3.16,
+     "end": 3.54
+    },
+    {
+     "text": "Tinggal",
+     "start": 3.92,
+     "end": 4.26
+    },
+    {
+     "text": "pilih,",
+     "start": 4.26,
+     "end": 4.68
+    },
+    {
+     "text": "perbaiki",
+     "start": 5.12,
+     "end": 5.56
+    },
+    {
+     "text": "jenis",
+     "start": 5.56,
+     "end": 6.04
+    },
+    {
+     "text": "atau",
+     "start": 6.04,
+     "end": 6.34
+    },
+    {
+     "text": "warnanya,",
+     "start": 6.34,
+     "end": 6.98
+    },
+    {
+     "text": "dan",
+     "start": 7.4,
+     "end": 7.54
+    },
+    {
+     "text": "inventorimu",
+     "start": 7.54,
+     "end": 8.38
+    },
+    {
+     "text": "ikut",
+     "start": 8.38,
+     "end": 8.82
+    },
+    {
+     "text": "diperbarui.",
+     "start": 8.82,
+     "end": 9.58
+    }
+   ]
+  },
+  "07": {
+   "file": "vo/recorded/07.wav",
+   "duration": 9.57,
+   "words": [
+    {
+     "text": "Mau",
+     "start": 0.3,
+     "end": 0.5
+    },
+    {
+     "text": "merakit",
+     "start": 0.5,
+     "end": 0.96
+    },
+    {
+     "text": "apa?",
+     "start": 0.96,
+     "end": 1.54
+    },
+    {
+     "text": "Pilih",
+     "start": 2,
+     "end": 2.32
+    },
+    {
+     "text": "temanya:",
+     "start": 2.32,
+     "end": 2.88
+    },
+    {
+     "text": "kendaraan,",
+     "start": 3.28,
+     "end": 3.98
+    },
+    {
+     "text": "hewan,",
+     "start": 4.48,
+     "end": 4.86
+    },
+    {
+     "text": "bangunan,",
+     "start": 5.16,
+     "end": 5.7
+    },
+    {
+     "text": "atau",
+     "start": 6.2,
+     "end": 6.3
+    },
+    {
+     "text": "kejutan,",
+     "start": 6.3,
+     "end": 6.98
+    },
+    {
+     "text": "satu",
+     "start": 7.46,
+     "end": 7.7
+    },
+    {
+     "text": "ide",
+     "start": 7.7,
+     "end": 8.12
+    },
+    {
+     "text": "dari",
+     "start": 8.12,
+     "end": 8.6
+    },
+    {
+     "text": "tiap",
+     "start": 8.6,
+     "end": 8.9
+    },
+    {
+     "text": "tema.",
+     "start": 8.9,
+     "end": 9.3
+    }
+   ]
+  },
+  "08": {
+   "file": "vo/recorded/08.wav",
+   "duration": 13.05,
+   "words": [
+    {
+     "text": "Claude",
+     "start": 0.3,
+     "end": 0.7
+    },
+    {
+     "text": "lalu",
+     "start": 0.7,
+     "end": 1.06
+    },
+    {
+     "text": "merakit",
+     "start": 1.06,
+     "end": 1.58
+    },
+    {
+     "text": "tiga",
+     "start": 1.58,
+     "end": 1.84
+    },
+    {
+     "text": "ide,",
+     "start": 1.84,
+     "end": 2.2
+    },
+    {
+     "text": "langsung",
+     "start": 2.58,
+     "end": 3.02
+    },
+    {
+     "text": "dari",
+     "start": 3.02,
+     "end": 3.26
+    },
+    {
+     "text": "foto",
+     "start": 3.26,
+     "end": 3.68
+    },
+    {
+     "text": "dan",
+     "start": 3.68,
+     "end": 3.94
+    },
+    {
+     "text": "kepinganmu",
+     "start": 3.94,
+     "end": 4.54
+    },
+    {
+     "text": "sendiri.",
+     "start": 4.54,
+     "end": 5.06
+    },
+    {
+     "text": "Kartunya",
+     "start": 5.64,
+     "end": 5.86
+    },
+    {
+     "text": "muncul",
+     "start": 5.86,
+     "end": 6.36
+    },
+    {
+     "text": "satu",
+     "start": 6.36,
+     "end": 6.74
+    },
+    {
+     "text": "per",
+     "start": 6.74,
+     "end": 6.9
+    },
+    {
+     "text": "satu,",
+     "start": 6.9,
+     "end": 7.16
+    },
+    {
+     "text": "dan",
+     "start": 7.76,
+     "end": 7.84
+    },
+    {
+     "text": "tiap",
+     "start": 7.84,
+     "end": 8.1
+    },
+    {
+     "text": "rakitan",
+     "start": 8.1,
+     "end": 8.64
+    },
+    {
+     "text": "dicek",
+     "start": 8.64,
+     "end": 9.4
+    },
+    {
+     "text": "BrickLayer:",
+     "start": 9.4,
+     "end": 10.38
+    },
+    {
+     "text": "tak",
+     "start": 10.66,
+     "end": 10.76
+    },
+    {
+     "text": "ada",
+     "start": 10.76,
+     "end": 10.96
+    },
+    {
+     "text": "yang",
+     "start": 10.96,
+     "end": 11.12
+    },
+    {
+     "text": "melayang",
+     "start": 11.12,
+     "end": 11.58
+    },
+    {
+     "text": "atau",
+     "start": 11.8,
+     "end": 12
+    },
+    {
+     "text": "bertabrakan.",
+     "start": 12,
+     "end": 12.5
+    }
+   ]
+  },
+  "09": {
+   "file": "vo/recorded/09.wav",
+   "duration": 9.16,
+   "words": [
+    {
+     "text": "Kita",
+     "start": 0.3,
+     "end": 0.58
+    },
+    {
+     "text": "pilih",
+     "start": 0.58,
+     "end": 1.1
+    },
+    {
+     "text": "truk",
+     "start": 1.16,
+     "end": 1.38
+    },
+    {
+     "text": "ini.",
+     "start": 1.38,
+     "end": 1.68
+    },
+    {
+     "text": "Ada",
+     "start": 2.06,
+     "end": 2.28
+    },
+    {
+     "text": "gambar",
+     "start": 2.28,
+     "end": 2.74
+    },
+    {
+     "text": "tri-di",
+     "start": 2.74,
+     "end": 3.14
+    },
+    {
+     "text": "dan",
+     "start": 3.14,
+     "end": 3.4
+    },
+    {
+     "text": "enam",
+     "start": 3.4,
+     "end": 3.66
+    },
+    {
+     "text": "langkah",
+     "start": 3.66,
+     "end": 4.02
+    },
+    {
+     "text": "merakit.",
+     "start": 4.02,
+     "end": 4.5
+    },
+    {
+     "text": "Enam",
+     "start": 4.9,
+     "end": 5.16
+    },
+    {
+     "text": "belas",
+     "start": 5.16,
+     "end": 5.4
+    },
+    {
+     "text": "kepingannya",
+     "start": 5.4,
+     "end": 5.96
+    },
+    {
+     "text": "sudah",
+     "start": 5.96,
+     "end": 6.3
+    },
+    {
+     "text": "lengkap.",
+     "start": 6.3,
+     "end": 6.68
+    },
+    {
+     "text": "Modelnya",
+     "start": 7.04,
+     "end": 7.56
+    },
+    {
+     "text": "juga",
+     "start": 7.56,
+     "end": 7.84
+    },
+    {
+     "text": "bisa",
+     "start": 7.84,
+     "end": 8.2
+    },
+    {
+     "text": "kamu",
+     "start": 8.2,
+     "end": 8.54
+    },
+    {
+     "text": "unduh.",
+     "start": 8.54,
+     "end": 8.88
+    }
+   ]
+  }
+ }
+}

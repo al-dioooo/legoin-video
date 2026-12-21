@@ -1,0 +1,96 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Mau merakit apa? Pilih temanya: kendaraan, hewan, bangunan, atau kejutan, satu ide dari tiap tema.",
+ "words": [
+  {
+   "text": "Mau",
+   "start": 0.3,
+   "end": 0.5,
+   "probability": 0.262
+  },
+  {
+   "text": "merakit",
+   "start": 0.5,
+   "end": 0.96,
+   "probability": 0.974
+  },
+  {
+   "text": "apa?",
+   "start": 0.96,
+   "end": 1.54,
+   "probability": 0.964
+  },
+  {
+   "text": "Pilih",
+   "start": 2.0,
+   "end": 2.32,
+   "probability": 0.974
+  },
+  {
+   "text": "temanya:",
+   "start": 2.32,
+   "end": 2.88,
+   "probability": 0.692
+  },
+  {
+   "text": "kendaraan,",
+   "start": 3.28,
+   "end": 3.98,
+   "probability": 0.721
+  },
+  {
+   "text": "hewan,",
+   "start": 4.48,
+   "end": 4.86,
+   "probability": 0.923
+  },
+  {
+   "text": "bangunan,",
+   "start": 5.16,
+   "end": 5.7,
+   "probability": 0.942
+  },
+  {
+   "text": "atau",
+   "start": 6.2,
+   "end": 6.3,
+   "probability": 0.893
+  },
+  {
+   "text": "kejutan,",
+   "start": 6.3,
+   "end": 6.98,
+   "probability": 0.748
+  },
+  {
+   "text": "satu",
+   "start": 7.46,
+   "end": 7.7,
+   "probability": 0.784
+  },
+  {
+   "text": "ide",
+   "start": 7.7,
+   "end": 8.12,
+   "probability": 0.977
+  },
+  {
+   "text": "dari",
+   "start": 8.12,
+   "end": 8.6,
+   "probability": 0.964
+  },
+  {
+   "text": "tiap",
+   "start": 8.6,
+   "end": 8.9,
+   "probability": 0.973
+  },
+  {
+   "text": "tema.",
+   "start": 8.9,
+   "end": 9.3,
+   "probability": 0.82
+  }
+ ]
+}
