@@ -2,7 +2,7 @@
 
 The demo video for **Legoin**, a LEGO scanner web app with AI build ideas: scan a pile of bricks, see what was detected, and get build ideas with 3D previews. Legoin is the final project of Kelompok 5 for Visual Komputer Cerdas (VISKOM), SV IPB University.
 
-The video runs about 90 seconds at 1920×1080 (16:9), with a Bahasa Indonesia voiceover. It mixes motion graphics with real captures of the app.
+The video runs 1:48.5 at 1920×1080 (16:9), with a Bahasa Indonesia voiceover. It mixes motion graphics with real captures of the app.
 
 ## Status
 
