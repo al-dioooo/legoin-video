@@ -9,6 +9,8 @@
     "check:timeline": "node scripts/check-timeline.mjs",
     "check": "pnpm typecheck && pnpm check:timeline",
     "vo:tts": "node scripts/tts.mjs",
+    "render:draft": "node scripts/render-draft.mjs",
+    "stills": "node scripts/stills.mjs",
     "capture": "node storyboard/capture/capture.mjs",
     "sheet": "node storyboard/sheet/render.mjs"
   },

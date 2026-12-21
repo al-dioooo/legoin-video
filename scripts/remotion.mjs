@@ -1,0 +1,23 @@
+// Shared by the render scripts: bundle the project once and pick the composition.
+import path from "node:path";
+import { bundle } from "@remotion/bundler";
+import { selectComposition } from "@remotion/renderer";
+import { VO_SOURCES } from "../src/vo/sources.ts";
+
+export const root = path.resolve(import.meta.dirname, "..");
+/** The host is shared: never render with more than 6 browser tabs. */
+export const CONCURRENCY = Math.min(6, Number(process.env.CONCURRENCY ?? 6));
+
+/** Props from the environment: VO_SOURCE picks the voiceover, as in the README. */
+export const inputProps = () => {
+  const voSource = process.env.VO_SOURCE ?? "tts-ardi";
+  if (!VO_SOURCES.includes(voSource)) throw new Error(`VO_SOURCE must be one of ${VO_SOURCES.join(", ")}`);
+  return { voSource };
+};
+
+export const prepare = async () => {
+  const props = inputProps();
+  const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts") });
+  const composition = await selectComposition({ serveUrl, id: "LegoinDemo", inputProps: props });
+  return { serveUrl, composition, inputProps: props };
+};
