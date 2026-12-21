@@ -22,8 +22,8 @@ const CORNERS: readonly { left: number; top: number; cols: number; rows: number;
   { left: 230, top: 250, cols: 2, rows: 2, fill: "yellow", rotate: 12 },
   { left: 1660, top: 100, cols: 2, rows: 3, fill: "blue", rotate: 20 },
   { left: 1560, top: 270, cols: 1, rows: 2, fill: "green", rotate: -10 },
-  { left: 110, top: 560, cols: 2, rows: 2, fill: "green", rotate: 8 },
-  { left: 1690, top: 560, cols: 2, rows: 4, fill: "yellow", rotate: -16 },
+  { left: 110, top: 800, cols: 2, rows: 2, fill: "green", rotate: 8 },
+  { left: 1700, top: 790, cols: 2, rows: 3, fill: "yellow", rotate: -16 },
 ];
 
 const Word: React.FC<{ frame: number; at: number; children: React.ReactNode }> = ({ frame, at, children }) => (
@@ -52,7 +52,8 @@ export const Scene11: React.FC = () => {
           <TopBrick cols={b.cols} rows={b.rows} fill={b.fill} stud={34} />
         </div>
       ))}
-      <AbsoluteFill style={{ alignItems: "center", paddingTop: 150 }}>
+      {/* Logo, tagline and tape all sit above the subtitle band. */}
+      <AbsoluteFill style={{ alignItems: "center", paddingTop: 100 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 40 }}>
           <LogoMark size={200} assemble={progress(frame, legoin - 8, duration.click * 2.2, ease.outExpo)} />
           <div
@@ -70,7 +71,7 @@ export const Scene11: React.FC = () => {
         </div>
         <div
           style={{
-            marginTop: 40,
+            marginTop: 30,
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
@@ -112,7 +113,7 @@ export const Scene11: React.FC = () => {
           position: "absolute",
           left: -60,
           right: -60,
-          top: 880,
+          top: 650,
           height: 116,
           backgroundColor: color.ink,
           overflow: "hidden",

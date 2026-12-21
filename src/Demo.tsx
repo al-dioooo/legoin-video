@@ -13,6 +13,7 @@ import { Scene08 } from "./scenes/Scene08";
 import { Scene09 } from "./scenes/Scene09";
 import { Scene10 } from "./scenes/Scene10";
 import { Scene11 } from "./scenes/Scene11";
+import { Subtitles } from "./subtitles/Subtitles";
 import { type SceneId, sceneFrames, sceneFrom, scenes } from "./timeline";
 import { Voiceover, VoProvider } from "./vo/Voiceover";
 
@@ -30,7 +31,7 @@ const SCENES: Record<SceneId, React.FC> = {
   11: Scene11,
 };
 
-export const Demo: React.FC<DemoProps> = ({ voSource, music, musicVolume }) => (
+export const Demo: React.FC<DemoProps> = ({ voSource, subtitles, music, musicVolume }) => (
   <VoProvider value={voSource}>
     <AbsoluteFill>
       <Baseplate />
@@ -47,6 +48,7 @@ export const Demo: React.FC<DemoProps> = ({ voSource, music, musicVolume }) => (
           </Sequence>
         );
       })}
+      {subtitles ? <Subtitles source={voSource} /> : null}
       <Voiceover source={voSource} />
       <Sequence name="Music (muted slot)" layout="none">
         <MusicSlot src={music} volume={musicVolume} />

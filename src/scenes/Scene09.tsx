@@ -15,9 +15,10 @@ const OVERVIEW = { x: 180, y: 84, w: 1561, h: 1055 };
 const TRUCK = { x: 1050, y: 200, w: 600, h: 405 };
 const STEPS = { x: 365, y: 532, w: 1190, h: 804 };
 const ASPECT = 1.48;
-const BROWSER = { left: 64, top: 90, width: 1210 };
+/** The window and the phone end above the subtitle band. */
+const BROWSER = { left: 64, top: 50, width: 1150 };
 const D = ui.ideaDetail;
-const PHONE_WIDTH = 350;
+const PHONE_WIDTH = 330;
 
 /** A tick drawn into a step's empty circle: a yellow dot with an ink check. */
 const Tick: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => {
@@ -89,7 +90,7 @@ export const Scene09: React.FC = () => {
         view={{ x: 0, y: 0, w: 390, h: 844 }}
         width={PHONE_WIDTH}
         chrome="phone"
-        style={{ left: 1430, top: 120 + (1 - phone) * 1000, transform: "rotate(2deg)", opacity: frame >= modelnya - 10 ? 1 : 0 }}
+        style={{ left: 1320, top: 90 + (1 - phone) * 1000, transform: "rotate(2deg)", opacity: frame >= modelnya - 10 ? 1 : 0 }}
       />
     </SceneShell>
   );

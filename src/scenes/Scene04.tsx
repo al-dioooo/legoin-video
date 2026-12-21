@@ -8,8 +8,9 @@ import { color, duration, ease } from "../tokens";
 import { useWordCue } from "../vo/Voiceover";
 
 const ASPECT = 0.705;
-const WIDTH = 700;
-const BROWSER = { left: (1920 - WIDTH) / 2 + 40, top: 30, width: WIDTH };
+/** Ends above the subtitle band. */
+const WIDTH = 578;
+const BROWSER = { left: (1920 - WIDTH) / 2 + 40, top: 12, width: WIDTH };
 
 /** 04's left column below the header: heading, photo and Pindai kepingan, with no text cut. */
 const PHOTO_STEP = { x: 391, y: 80, w: 705, h: 1000 };

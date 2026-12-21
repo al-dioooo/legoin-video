@@ -10,7 +10,8 @@ import { useWordCue } from "../vo/Voiceover";
 /** The page top, whole header and themes down to the gutter above the footer. */
 const THEMES = { x: 380, y: 0, w: 1165, h: 620 };
 const ASPECT = THEMES.w / THEMES.h;
-const BROWSER = { left: 250, top: 92, width: 1400 };
+/** Ends above the subtitle band. */
+const BROWSER = { left: 250, top: 80, width: 1400 };
 const T = ui.ideasTheme;
 const [KENDARAAN] = T.cards;
 

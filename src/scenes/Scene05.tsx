@@ -15,7 +15,10 @@ import { useWordCue } from "../vo/Voiceover";
  */
 const RESULTS = { x: 380, y: 240, w: 1160, h: 1000 };
 const ASPECT = RESULTS.w / RESULTS.h;
-const BROWSER = { left: 510, top: 28, width: 900 };
+/** The window, stage strip and stickers all end above the subtitle band. */
+const BROWSER = { left: 560, top: 16, width: 800 };
+const STRIP = { top: 778, width: 330, height: 100, gap: 90 };
+const stripLeft = (i: number) => (1920 - 3 * STRIP.width - 2 * STRIP.gap) / 2 + i * (STRIP.width + STRIP.gap);
 const P = photoIn.results;
 const BOX_STAGGER = 3;
 
@@ -42,9 +45,9 @@ const StageCard: React.FC<{ name: string; job: string; style: React.CSSPropertie
   <div
     style={{
       position: "absolute",
-      top: 880,
-      width: 380,
-      height: 128,
+      top: STRIP.top,
+      width: STRIP.width,
+      height: STRIP.height,
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
@@ -57,13 +60,13 @@ const StageCard: React.FC<{ name: string; job: string; style: React.CSSPropertie
       ...style,
     }}
   >
-    <div style={{ fontFamily: font.display, fontSize: 42, lineHeight: 1.2, color: color.ink }}>{name}</div>
-    <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 28, lineHeight: 1.3, color: color.inkSecondary }}>{job}</div>
+    <div style={{ fontFamily: font.display, fontSize: 36, lineHeight: 1.2, color: color.ink }}>{name}</div>
+    <div style={{ fontFamily: font.sans, fontWeight: 600, fontSize: 24, lineHeight: 1.3, color: color.inkSecondary }}>{job}</div>
   </div>
 );
 
 const Arrow: React.FC<{ left: number; draw: number }> = ({ left, draw }) => (
-  <svg width={60} height={40} style={{ position: "absolute", left, top: 924, overflow: "visible" }}>
+  <svg width={60} height={40} style={{ position: "absolute", left, top: STRIP.top + STRIP.height / 2 - 20, overflow: "visible" }}>
     <path
       d="M4 20 H50 M36 7 L52 20 L36 33"
       fill="none"
@@ -129,7 +132,7 @@ export const Scene05: React.FC = () => {
       <div
         style={{
           position: "absolute",
-          left: 1460,
+          left: 1410,
           top: 330,
           ...clickIn(frame, boxesAt - 6, { drop: 36, rotate: 3 }),
         }}
@@ -147,9 +150,9 @@ export const Scene05: React.FC = () => {
             <StageCard
               name={stage.name}
               job={stage.job}
-              style={{ left: 290 + i * 470, ...clickIn(frame, at - 3, { drop: 30, rotate: i === 1 ? 1 : -1 }) }}
+              style={{ left: stripLeft(i), ...clickIn(frame, at - 3, { drop: 30, rotate: i === 1 ? 1 : -1 }) }}
             />
-            {i > 0 ? <Arrow left={290 + i * 470 - 78} draw={progress(frame, at - 14, 10, ease.outExpo)} /> : null}
+            {i > 0 ? <Arrow left={stripLeft(i) - STRIP.gap / 2 - 30} draw={progress(frame, at - 14, 10, ease.outExpo)} /> : null}
           </div>
         );
       })}

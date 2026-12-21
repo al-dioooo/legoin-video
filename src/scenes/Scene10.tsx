@@ -10,7 +10,8 @@ import { useWordCue } from "../vo/Voiceover";
 /** The title down to the gutter under the scan cards. */
 const HISTORY = { x: 370, y: 95, w: 1080, h: 885 };
 const ASPECT = HISTORY.w / HISTORY.h;
-const BROWSER = { left: 460, top: 60, width: 1000 };
+/** Ends above the subtitle band. */
+const BROWSER = { left: 500, top: 60, width: 920 };
 /** Scan cards with their hard shadow. */
 const CARDS = ui.history.cards.map((r) => ({ x: r.x - 2, y: r.y - 2, w: r.w + 12, h: r.h + 12 }));
 
@@ -42,7 +43,7 @@ export const Scene10: React.FC = () => {
           <Ring rect={ui.history.cards[0]} progress={progress(frame, tersimpan - 4, duration.click)} pad={8} round={26} />
         </Shot>
       </div>
-      <div style={{ position: "absolute", left: 1270, top: 860, ...clickIn(frame, akunmu - 2, { drop: 36, rotate: -3 }) }}>
+      <div style={{ position: "absolute", left: 1330, top: 700, ...clickIn(frame, akunmu - 2, { drop: 36, rotate: -3 }) }}>
         <Sticker face="sans" size={48} tone="card" rotate={0}>
           Tersimpan di akunmu
         </Sticker>

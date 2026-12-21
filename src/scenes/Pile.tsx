@@ -44,7 +44,7 @@ export const PILE: readonly PileBrick[] = Array.from({ length: 28 }, (_, i) => {
   const [cols, rows, kind] = SHAPES[i % SHAPES.length]!;
   return {
     x: 1130 + Math.cos(angle) * reach * 440,
-    y: 590 + Math.sin(angle) * reach * 270,
+    y: 540 + Math.sin(angle) * reach * 240,
     rotate: (random(`t${i}`) > 0.5 ? 90 : 0) + (random(`j${i}`) - 0.5) * 50,
     cols,
     rows,
@@ -69,7 +69,7 @@ export const Pile: React.FC<{ frame: number; start?: number; stagger?: number; w
       position: "absolute",
       inset: 0,
       transform: `translateX(${offsetX}px) rotate(${wobble}deg)`,
-      transformOrigin: "1130px 620px",
+      transformOrigin: "1130px 570px",
     }}
   >
     {PILE.map((b, i) => {
