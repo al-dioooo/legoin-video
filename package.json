@@ -3,12 +3,30 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "studio": "remotion studio",
+    "bundle": "remotion bundle --out-dir build/bundle",
+    "typecheck": "tsc --noEmit",
+    "check:timeline": "node scripts/check-timeline.mjs",
+    "check": "pnpm typecheck && pnpm check:timeline",
     "capture": "node storyboard/capture/capture.mjs",
     "sheet": "node storyboard/sheet/render.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
-    "playwright": "1.65.0"
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.2",
+    "playwright": "1.65.0",
+    "typescript": "5.9.3"
   },
-  "packageManager": "pnpm@12.14.0"
+  "packageManager": "pnpm@12.14.0",
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/media-parser": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.551"
+  }
 }
