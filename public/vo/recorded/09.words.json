@@ -1,0 +1,132 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Kita pilih truk ini. Ada gambar tri-di dan enam langkah merakit. Enam belas kepingannya sudah lengkap. Modelnya juga bisa kamu unduh.",
+ "words": [
+  {
+   "text": "Kita",
+   "start": 0.58,
+   "end": 0.58,
+   "probability": 0.07
+  },
+  {
+   "text": "pilih",
+   "start": 0.58,
+   "end": 1.1,
+   "probability": 0.993
+  },
+  {
+   "text": "truk",
+   "start": 1.16,
+   "end": 1.38,
+   "probability": 0.521
+  },
+  {
+   "text": "ini.",
+   "start": 1.38,
+   "end": 1.68,
+   "probability": 0.807
+  },
+  {
+   "text": "Ada",
+   "start": 2.06,
+   "end": 2.28,
+   "probability": 0.954
+  },
+  {
+   "text": "gambar",
+   "start": 2.28,
+   "end": 2.74,
+   "probability": 0.994
+  },
+  {
+   "text": "tri-di",
+   "start": 2.74,
+   "end": 3.14,
+   "probability": 0.274
+  },
+  {
+   "text": "dan",
+   "start": 3.14,
+   "end": 3.4,
+   "probability": 0.926
+  },
+  {
+   "text": "enam",
+   "start": 3.4,
+   "end": 3.66,
+   "probability": 0.84
+  },
+  {
+   "text": "langkah",
+   "start": 3.66,
+   "end": 4.02,
+   "probability": 0.985
+  },
+  {
+   "text": "merakit.",
+   "start": 4.02,
+   "end": 4.5,
+   "probability": 0.917
+  },
+  {
+   "text": "Enam",
+   "start": 4.9,
+   "end": 5.16,
+   "probability": 0.829
+  },
+  {
+   "text": "belas",
+   "start": 5.16,
+   "end": 5.4,
+   "probability": 0.974
+  },
+  {
+   "text": "kepingannya",
+   "start": 5.4,
+   "end": 5.96,
+   "probability": 0.719
+  },
+  {
+   "text": "sudah",
+   "start": 5.96,
+   "end": 6.3,
+   "probability": 0.974
+  },
+  {
+   "text": "lengkap.",
+   "start": 6.3,
+   "end": 6.68,
+   "probability": 0.91
+  },
+  {
+   "text": "Modelnya",
+   "start": 7.04,
+   "end": 7.56,
+   "probability": 0.933
+  },
+  {
+   "text": "juga",
+   "start": 7.56,
+   "end": 7.84,
+   "probability": 0.974
+  },
+  {
+   "text": "bisa",
+   "start": 7.84,
+   "end": 8.2,
+   "probability": 0.992
+  },
+  {
+   "text": "kamu",
+   "start": 8.2,
+   "end": 8.54,
+   "probability": 0.989
+  },
+  {
+   "text": "unduh.",
+   "start": 8.54,
+   "end": 8.88,
+   "probability": 0.869
+  }
+ ]
+}

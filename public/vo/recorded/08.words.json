@@ -1,0 +1,168 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Claude lalu merakit tiga ide, langsung dari foto dan kepinganmu sendiri. Kartunya muncul satu per satu, dan tiap rakitan dicek BrickLayer: tak ada yang melayang atau bertabrakan.",
+ "words": [
+  {
+   "text": "Claude",
+   "start": 0.46,
+   "end": 0.7,
+   "probability": 0.472
+  },
+  {
+   "text": "lalu",
+   "start": 0.7,
+   "end": 1.06,
+   "probability": 0.975
+  },
+  {
+   "text": "merakit",
+   "start": 1.06,
+   "end": 1.58,
+   "probability": 0.834
+  },
+  {
+   "text": "tiga",
+   "start": 1.58,
+   "end": 1.84,
+   "probability": 0.626
+  },
+  {
+   "text": "ide,",
+   "start": 1.84,
+   "end": 2.2,
+   "probability": 0.713
+  },
+  {
+   "text": "langsung",
+   "start": 2.58,
+   "end": 3.02,
+   "probability": 0.746
+  },
+  {
+   "text": "dari",
+   "start": 3.02,
+   "end": 3.26,
+   "probability": 0.995
+  },
+  {
+   "text": "foto",
+   "start": 3.26,
+   "end": 3.68,
+   "probability": 0.983
+  },
+  {
+   "text": "dan",
+   "start": 3.68,
+   "end": 3.94,
+   "probability": 0.968
+  },
+  {
+   "text": "kepinganmu",
+   "start": 3.94,
+   "end": 4.54,
+   "probability": 0.987
+  },
+  {
+   "text": "sendiri.",
+   "start": 4.54,
+   "end": 5.06,
+   "probability": 0.823
+  },
+  {
+   "text": "Kartunya",
+   "start": 5.64,
+   "end": 5.86,
+   "probability": 0.74
+  },
+  {
+   "text": "muncul",
+   "start": 5.86,
+   "end": 6.36,
+   "probability": 0.993
+  },
+  {
+   "text": "satu",
+   "start": 6.36,
+   "end": 6.74,
+   "probability": 0.992
+  },
+  {
+   "text": "per",
+   "start": 6.74,
+   "end": 6.9,
+   "probability": 0.505
+  },
+  {
+   "text": "satu,",
+   "start": 6.9,
+   "end": 7.16,
+   "probability": 0.795
+  },
+  {
+   "text": "dan",
+   "start": 7.76,
+   "end": 7.84,
+   "probability": 0.962
+  },
+  {
+   "text": "tiap",
+   "start": 7.84,
+   "end": 8.1,
+   "probability": 0.971
+  },
+  {
+   "text": "rakitan",
+   "start": 8.1,
+   "end": 8.64,
+   "probability": 0.958
+  },
+  {
+   "text": "dicek",
+   "start": 8.64,
+   "end": 9.4,
+   "probability": 0.624
+  },
+  {
+   "text": "BrickLayer:",
+   "start": 9.4,
+   "end": 10.38,
+   "probability": 0.364
+  },
+  {
+   "text": "tak",
+   "start": 10.66,
+   "end": 10.76,
+   "probability": 0.802
+  },
+  {
+   "text": "ada",
+   "start": 10.76,
+   "end": 10.96,
+   "probability": 0.994
+  },
+  {
+   "text": "yang",
+   "start": 10.96,
+   "end": 11.12,
+   "probability": 0.982
+  },
+  {
+   "text": "melayang",
+   "start": 11.12,
+   "end": 11.58,
+   "probability": 0.956
+  },
+  {
+   "text": "atau",
+   "start": 11.8,
+   "end": 12.0,
+   "probability": 0.853
+  },
+  {
+   "text": "bertabrakan.",
+   "start": 12.0,
+   "end": 12.5,
+   "probability": 0.972
+  }
+ ]
+}

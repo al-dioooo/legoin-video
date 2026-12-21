@@ -1,7 +1,7 @@
 import { DEFAULT_VO_SOURCE, type VoSource } from "./vo/sources";
 
 export type DemoProps = {
-  /** `tts-ardi` (default), `tts-gadis` or `recorded`. The render scripts read VO_SOURCE. */
+  /** `recorded` (default), `tts-ardi` or `tts-gadis`. The render scripts read VO_SOURCE. */
   voSource: VoSource;
   /** Burned-in Bahasa Indonesia subtitles, on by default. The render scripts read SUBTITLES=off. */
   subtitles: boolean;

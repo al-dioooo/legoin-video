@@ -1,10 +1,10 @@
-// Subtitle cues from the VO script, timed by the Ardi TTS word boundaries. One source for
+// Subtitle cues from each scene's VO line, timed by the VO source's words. One source for
 // the burned-in subtitles and the .srt/.vtt sidecars (`pnpm subs`).
 // Imports carry .ts extensions so Node scripts can import this file directly.
-import { FPS, type Scene, scenes } from "../timeline.ts";
+import { clipName, FPS, type Scene, scenes } from "../timeline.ts";
+import type { SceneTimings, Word } from "../vo/timings.ts";
 import { PRONUNCIATIONS } from "./pronunciations.ts";
 
-export type Word = { text: string; start: number; end: number };
 export type Cue = { index: number; scene: number; start: number; end: number; lines: string[] };
 
 export const MAX_LINE = 42;
@@ -35,23 +35,23 @@ const endsPhrase = (token: Token) => /[,;:.?!…]$/u.test(token.text);
 const endsSentence = (tokens: readonly Token[]) => /[.?!…]$/u.test(tokens[tokens.length - 1]!.text);
 const toFrame = (seconds: number) => Math.round(seconds * FPS) / FPS;
 
-/** The VO's written words, each timed by the TTS words that say it. */
-const align = (scene: Scene, words: readonly Word[]): Token[] => {
+/** The line's written words, each timed by the spoken words that say it. */
+const align = (scene: Scene, line: string, words: readonly Word[]): Token[] => {
   const tokens: Token[] = [];
   let at = 0;
-  for (const text of scene.vo.split(/\s+/)) {
+  for (const text of line.split(/\s+/)) {
     const written = text.replace(/[.,:;?!…]+$/u, "");
     const said = (PRONUNCIATIONS.find((p) => p.display === written)?.spoken ?? written).split(/\s+/);
     const span = words.slice(at, at + said.length);
     if (span.length !== said.length || span.some((w, i) => bare(w.text) !== bare(said[i]!))) {
       throw new Error(
-        `scene ${scene.id}: "${text}" doesn't match the TTS words "${span.map((w) => w.text).join(" ")}"; add its pronunciation to PRONUNCIATIONS`,
+        `scene ${scene.id}: "${text}" doesn't match the spoken words "${span.map((w) => w.text).join(" ")}"; add its pronunciation to PRONUNCIATIONS`,
       );
     }
     tokens.push({ text, start: span[0]!.start, end: span[span.length - 1]!.end });
     at += said.length;
   }
-  if (at !== words.length) throw new Error(`scene ${scene.id}: the TTS spoke ${words.length - at} more words than the VO line`);
+  if (at !== words.length) throw new Error(`scene ${scene.id}: the clip says ${words.length - at} more words than its line`);
   return tokens;
 };
 
@@ -108,19 +108,15 @@ const group = (tokens: readonly Token[]): Token[][][] => {
   return cues;
 };
 
-/**
- * Every cue of the video. `words` holds each scene's TTS word timings by clip name
- * ("01"…"11"), in seconds from the start of the clip.
- */
-export const buildCues = (words: Readonly<Record<string, readonly Word[]>>): Cue[] => {
+/** Every cue of the video, from each scene's timings by clip name ("01"…"11"). */
+export const buildCues = (timings: Readonly<Record<string, SceneTimings>>): Cue[] => {
   const cues: Cue[] = [];
   for (const scene of scenes) {
-    const clip = String(scene.id).padStart(2, "0");
-    const sceneWords = words[clip];
-    if (!sceneWords) throw new Error(`No word timings for scene ${scene.id}`);
-    const offset = scene.start + scene.voOffset;
+    const timed = timings[clipName(scene.id)];
+    if (!timed) throw new Error(`No word timings for scene ${scene.id}`);
+    const offset = scene.start;
     const sceneEnd = scene.start + scene.duration;
-    const groups = group(align(scene, sceneWords));
+    const groups = group(align(scene, timed.line, timed.words));
     groups.forEach((phrases, i) => {
       const tokens = phrases.flat();
       const lines = breakLines(phrases);

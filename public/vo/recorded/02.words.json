@@ -1,0 +1,84 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Kenalin, Legoin. Cukup satu foto, Legoin mengenali kepinganmu, lalu memberi tiga ide rakitan.",
+ "words": [
+  {
+   "text": "Kenalin,",
+   "start": 0.44,
+   "end": 1.0,
+   "probability": 0.487
+  },
+  {
+   "text": "Legoin.",
+   "start": 1.3,
+   "end": 1.72,
+   "probability": 0.427
+  },
+  {
+   "text": "Cukup",
+   "start": 2.1,
+   "end": 2.3,
+   "probability": 0.988
+  },
+  {
+   "text": "satu",
+   "start": 2.3,
+   "end": 2.48,
+   "probability": 0.814
+  },
+  {
+   "text": "foto,",
+   "start": 2.48,
+   "end": 2.98,
+   "probability": 0.638
+  },
+  {
+   "text": "Legoin",
+   "start": 3.34,
+   "end": 3.72,
+   "probability": 0.907
+  },
+  {
+   "text": "mengenali",
+   "start": 3.72,
+   "end": 4.16,
+   "probability": 0.997
+  },
+  {
+   "text": "kepinganmu,",
+   "start": 4.16,
+   "end": 4.86,
+   "probability": 0.863
+  },
+  {
+   "text": "lalu",
+   "start": 5.04,
+   "end": 5.28,
+   "probability": 0.55
+  },
+  {
+   "text": "memberi",
+   "start": 5.28,
+   "end": 5.7,
+   "probability": 0.995
+  },
+  {
+   "text": "tiga",
+   "start": 5.72,
+   "end": 5.92,
+   "probability": 0.879
+  },
+  {
+   "text": "ide",
+   "start": 5.92,
+   "end": 6.1,
+   "probability": 0.946
+  },
+  {
+   "text": "rakitan.",
+   "start": 6.1,
+   "end": 6.28,
+   "probability": 0.931
+  }
+ ]
+}

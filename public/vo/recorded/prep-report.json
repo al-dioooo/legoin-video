@@ -1,0 +1,625 @@
+{
+ "settings": {
+  "ffmpeg": "7.0.2-static",
+  "denoiser": "DeepFilterNet3 (deepfilternet 0.5.6), atten_lim_db=12",
+  "pauseExpander": "-12 dB outside speech ±0.06 s, 0.04 s ramps, keyed on a full-strength DeepFilterNet3 pass",
+  "clickSkip": 0.15,
+  "highPassHz": 80,
+  "speechGate": "10 ms RMS, 120 Hz–6 kHz, 40 dB under the loudest frame (-32 dBFS on the source)",
+  "roomTone": 0.3,
+  "maxPause": 0.4,
+  "crossfade": 0.02,
+  "targetLufs": -16.0,
+  "ceilingDbtp": -1.5,
+  "fades": [
+   0.01,
+   0.03
+  ],
+  "floor": "full-band RMS of each pause, 0.06 s clear of speech; median and worst over the clip"
+ },
+ "clips": {
+  "01": {
+   "source": "01.m4a",
+   "raw": {
+    "duration": 11.563,
+    "lufs": -17.7,
+    "truePeakDbtp": -0.1,
+    "speechStart": 2.53,
+    "speechEnd": 10.8,
+    "speechSpan": 8.27,
+    "endGap": 0.763,
+    "floor": {
+     "medianDbfs": -41.9,
+     "worstDbfs": -39.0,
+     "pauses": 6
+    }
+   },
+   "pausesCut": 3,
+   "pauseTimeRemoved": 0.94,
+   "roomTonePadded": 0.0,
+   "gainDb": 2.4,
+   "limiterMaxDb": 3.6,
+   "prepared": {
+    "file": "vo/recorded/01.wav",
+    "duration": 7.96,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.29,
+    "speechEnd": 7.67,
+    "speechSpan": 7.38,
+    "floor": {
+     "medianDbfs": -63.8,
+     "worstDbfs": -61.8,
+     "pauses": 6
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 2.23,
+     "length": 2.74
+    },
+    {
+     "clip": 2.72,
+     "source": 5.13,
+     "length": 1.68
+    },
+    {
+     "clip": 4.38,
+     "source": 7.01,
+     "length": 1.65
+    },
+    {
+     "clip": 6.01,
+     "source": 9.18,
+     "length": 1.95
+    }
+   ]
+  },
+  "02": {
+   "source": "02.m4a",
+   "raw": {
+    "duration": 8.363,
+    "lufs": -17.6,
+    "truePeakDbtp": 0.1,
+    "speechStart": 1.39,
+    "speechEnd": 7.82,
+    "speechSpan": 6.43,
+    "endGap": 0.543,
+    "floor": {
+     "medianDbfs": -44.2,
+     "worstDbfs": -34.5,
+     "pauses": 5
+    }
+   },
+   "pausesCut": 1,
+   "pauseTimeRemoved": 0.14,
+   "roomTonePadded": 0.0,
+   "gainDb": 2.2,
+   "limiterMaxDb": 3.6,
+   "prepared": {
+    "file": "vo/recorded/02.wav",
+    "duration": 6.92,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.29,
+    "speechEnd": 6.63,
+    "speechSpan": 6.34,
+    "floor": {
+     "medianDbfs": -64.4,
+     "worstDbfs": -62.6,
+     "pauses": 5
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.09,
+     "length": 3.16
+    },
+    {
+     "clip": 3.14,
+     "source": 4.37,
+     "length": 3.78
+    }
+   ]
+  },
+  "03": {
+   "source": "03.m4a",
+   "raw": {
+    "duration": 8.235,
+    "lufs": -18.1,
+    "truePeakDbtp": -2.4,
+    "speechStart": 1.84,
+    "speechEnd": 8.19,
+    "speechSpan": 6.35,
+    "endGap": 0.045,
+    "floor": {
+     "medianDbfs": -44.3,
+     "worstDbfs": -41.9,
+     "pauses": 3
+    }
+   },
+   "pausesCut": 1,
+   "pauseTimeRemoved": 0.0,
+   "roomTonePadded": 0.275,
+   "gainDb": 2.5,
+   "limiterMaxDb": 0.9,
+   "prepared": {
+    "file": "vo/recorded/03.wav",
+    "duration": 6.98,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.29,
+    "speechEnd": 6.7,
+    "speechSpan": 6.41,
+    "floor": {
+     "medianDbfs": -65.9,
+     "worstDbfs": -63.7,
+     "pauses": 3
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.53,
+     "length": 4.16
+    },
+    {
+     "clip": 4.14,
+     "source": 5.67,
+     "length": 2.5647
+    }
+   ]
+  },
+  "04": {
+   "source": "04.m4a",
+   "raw": {
+    "duration": 10.283,
+    "lufs": -18.0,
+    "truePeakDbtp": -0.1,
+    "speechStart": 1.94,
+    "speechEnd": 10.07,
+    "speechSpan": 8.13,
+    "endGap": 0.213,
+    "floor": {
+     "medianDbfs": -42.5,
+     "worstDbfs": -39.1,
+     "pauses": 6
+    }
+   },
+   "pausesCut": 3,
+   "pauseTimeRemoved": 0.3,
+   "roomTonePadded": 0.107,
+   "gainDb": 2.6,
+   "limiterMaxDb": 3.6,
+   "prepared": {
+    "file": "vo/recorded/04.wav",
+    "duration": 8.46,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.29,
+    "speechEnd": 8.16,
+    "speechSpan": 7.87,
+    "floor": {
+     "medianDbfs": -63.5,
+     "worstDbfs": -62.4,
+     "pauses": 6
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.63,
+     "length": 1.68
+    },
+    {
+     "clip": 1.66,
+     "source": 3.32,
+     "length": 1.85
+    },
+    {
+     "clip": 3.49,
+     "source": 5.29,
+     "length": 3.22
+    },
+    {
+     "clip": 6.69,
+     "source": 8.62,
+     "length": 1.6627
+    }
+   ]
+  },
+  "05": {
+   "source": "05.m4a",
+   "raw": {
+    "duration": 17.323,
+    "lufs": -18.2,
+    "truePeakDbtp": -0.6,
+    "speechStart": 1.74,
+    "speechEnd": 17.26,
+    "speechSpan": 15.52,
+    "endGap": 0.063,
+    "floor": {
+     "medianDbfs": -43.3,
+     "worstDbfs": -42.0,
+     "pauses": 9
+    }
+   },
+   "pausesCut": 3,
+   "pauseTimeRemoved": 0.52,
+   "roomTonePadded": 0.267,
+   "gainDb": 2.7,
+   "limiterMaxDb": 3.4,
+   "prepared": {
+    "file": "vo/recorded/05.wav",
+    "duration": 15.64,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.3,
+    "speechEnd": 15.34,
+    "speechSpan": 15.04,
+    "floor": {
+     "medianDbfs": -64.4,
+     "worstDbfs": -63.5,
+     "pauses": 9
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.43,
+     "length": 2.43
+    },
+    {
+     "clip": 2.41,
+     "source": 3.92,
+     "length": 3.06
+    },
+    {
+     "clip": 5.45,
+     "source": 7.16,
+     "length": 5.8
+    },
+    {
+     "clip": 11.23,
+     "source": 13.18,
+     "length": 4.1427
+    }
+   ]
+  },
+  "06": {
+   "source": "06.m4a",
+   "raw": {
+    "duration": 11.605,
+    "lufs": -17.7,
+    "truePeakDbtp": 0.4,
+    "speechStart": 2.09,
+    "speechEnd": 11.5,
+    "speechSpan": 9.41,
+    "endGap": 0.105,
+    "floor": {
+     "medianDbfs": -45.2,
+     "worstDbfs": -41.9,
+     "pauses": 5
+    }
+   },
+   "pausesCut": 2,
+   "pauseTimeRemoved": 0.2,
+   "roomTonePadded": 0.225,
+   "gainDb": 2.8,
+   "limiterMaxDb": 4.6,
+   "prepared": {
+    "file": "vo/recorded/06.wav",
+    "duration": 9.84,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.3,
+    "speechEnd": 9.54,
+    "speechSpan": 9.24,
+    "floor": {
+     "medianDbfs": -66.4,
+     "worstDbfs": -66.0,
+     "pauses": 5
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.79,
+     "length": 3.73
+    },
+    {
+     "clip": 3.71,
+     "source": 5.57,
+     "length": 1.23
+    },
+    {
+     "clip": 4.92,
+     "source": 6.91,
+     "length": 4.6953
+    }
+   ]
+  },
+  "07": {
+   "source": "07.m4a",
+   "raw": {
+    "duration": 11.264,
+    "lufs": -18.2,
+    "truePeakDbtp": -0.5,
+    "speechStart": 1.12,
+    "speechEnd": 10.82,
+    "speechSpan": 9.7,
+    "endGap": 0.444,
+    "floor": {
+     "medianDbfs": -43.0,
+     "worstDbfs": -41.2,
+     "pauses": 9
+    }
+   },
+   "pausesCut": 4,
+   "pauseTimeRemoved": 0.76,
+   "roomTonePadded": 0.0,
+   "gainDb": 2.9,
+   "limiterMaxDb": 3.6,
+   "prepared": {
+    "file": "vo/recorded/07.wav",
+    "duration": 9.57,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.3,
+    "speechEnd": 9.27,
+    "speechSpan": 8.97,
+    "floor": {
+     "medianDbfs": -64.3,
+     "worstDbfs": -63.4,
+     "pauses": 7
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 0.81,
+     "length": 1.76
+    },
+    {
+     "clip": 1.74,
+     "source": 2.8,
+     "length": 1.33
+    },
+    {
+     "clip": 3.05,
+     "source": 4.33,
+     "length": 1.1
+    },
+    {
+     "clip": 4.13,
+     "source": 5.59,
+     "length": 3.02
+    },
+    {
+     "clip": 7.13,
+     "source": 8.7,
+     "length": 2.44
+    }
+   ]
+  },
+  "08": {
+   "source": "08.m4a",
+   "raw": {
+    "duration": 16.043,
+    "lufs": -17.7,
+    "truePeakDbtp": 0.0,
+    "speechStart": 3.0,
+    "speechEnd": 15.86,
+    "speechSpan": 12.86,
+    "endGap": 0.183,
+    "floor": {
+     "medianDbfs": -43.8,
+     "worstDbfs": -42.1,
+     "pauses": 9
+    }
+   },
+   "pausesCut": 3,
+   "pauseTimeRemoved": 0.45,
+   "roomTonePadded": 0.147,
+   "gainDb": 2.6,
+   "limiterMaxDb": 4.0,
+   "prepared": {
+    "file": "vo/recorded/08.wav",
+    "duration": 13.05,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.3,
+    "speechEnd": 12.76,
+    "speechSpan": 12.46,
+    "floor": {
+     "medianDbfs": -64.5,
+     "worstDbfs": -60.3,
+     "pauses": 8
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 2.69,
+     "length": 2.39
+    },
+    {
+     "clip": 2.37,
+     "source": 5.27,
+     "length": 2.88
+    },
+    {
+     "clip": 5.23,
+     "source": 8.35,
+     "length": 2.26
+    },
+    {
+     "clip": 7.47,
+     "source": 10.61,
+     "length": 5.4327
+    }
+   ]
+  },
+  "09": {
+   "source": "09.m4a",
+   "raw": {
+    "duration": 11.733,
+    "lufs": -18.1,
+    "truePeakDbtp": -0.5,
+    "speechStart": 2.17,
+    "speechEnd": 11.15,
+    "speechSpan": 8.98,
+    "endGap": 0.583,
+    "floor": {
+     "medianDbfs": -45.0,
+     "worstDbfs": -44.5,
+     "pauses": 5
+    }
+   },
+   "pausesCut": 3,
+   "pauseTimeRemoved": 0.46,
+   "roomTonePadded": 0.0,
+   "gainDb": 2.5,
+   "limiterMaxDb": 3.2,
+   "prepared": {
+    "file": "vo/recorded/09.wav",
+    "duration": 9.16,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.3,
+    "speechEnd": 8.86,
+    "speechSpan": 8.56,
+    "floor": {
+     "medianDbfs": -67.2,
+     "worstDbfs": -65.0,
+     "pauses": 5
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.85,
+     "length": 1.86
+    },
+    {
+     "clip": 1.84,
+     "source": 3.79,
+     "length": 2.85
+    },
+    {
+     "clip": 4.67,
+     "source": 6.77,
+     "length": 2.17
+    },
+    {
+     "clip": 6.82,
+     "source": 9.13,
+     "length": 2.34
+    }
+   ]
+  },
+  "10": {
+   "source": "10.m4a",
+   "raw": {
+    "duration": 8.405,
+    "lufs": -18.3,
+    "truePeakDbtp": -0.3,
+    "speechStart": 2.16,
+    "speechEnd": 8.22,
+    "speechSpan": 6.06,
+    "endGap": 0.185,
+    "floor": {
+     "medianDbfs": -44.8,
+     "worstDbfs": -39.5,
+     "pauses": 5
+    }
+   },
+   "pausesCut": 1,
+   "pauseTimeRemoved": 0.05,
+   "roomTonePadded": 0.145,
+   "gainDb": 3.0,
+   "limiterMaxDb": 4.0,
+   "prepared": {
+    "file": "vo/recorded/10.wav",
+    "duration": 6.78,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.28,
+    "speechEnd": 6.49,
+    "speechSpan": 6.21,
+    "floor": {
+     "medianDbfs": -65.6,
+     "worstDbfs": -62.9,
+     "pauses": 5
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.72,
+     "length": 3.91
+    },
+    {
+     "clip": 3.89,
+     "source": 5.66,
+     "length": 2.7453
+    }
+   ]
+  },
+  "11": {
+   "source": "11.m4a",
+   "raw": {
+    "duration": 12.629,
+    "lufs": -17.9,
+    "truePeakDbtp": -0.1,
+    "speechStart": 1.93,
+    "speechEnd": 12.34,
+    "speechSpan": 10.41,
+    "endGap": 0.289,
+    "floor": {
+     "medianDbfs": -45.7,
+     "worstDbfs": -31.2,
+     "pauses": 7
+    }
+   },
+   "pausesCut": 2,
+   "pauseTimeRemoved": 0.16,
+   "roomTonePadded": 0.041,
+   "gainDb": 2.5,
+   "limiterMaxDb": 3.9,
+   "prepared": {
+    "file": "vo/recorded/11.wav",
+    "duration": 10.88,
+    "lufs": -16.0,
+    "truePeakDbtp": -1.5,
+    "speechStart": 0.28,
+    "speechEnd": 10.59,
+    "speechSpan": 10.31,
+    "floor": {
+     "medianDbfs": -67.9,
+     "worstDbfs": -61.9,
+     "pauses": 7
+    }
+   },
+   "edits": [
+    {
+     "clip": 0.0,
+     "source": 1.63,
+     "length": 3.54
+    },
+    {
+     "clip": 3.52,
+     "source": 5.31,
+     "length": 4.14
+    },
+    {
+     "clip": 7.64,
+     "source": 9.43,
+     "length": 3.1993
+    }
+   ]
+  }
+ }
+}

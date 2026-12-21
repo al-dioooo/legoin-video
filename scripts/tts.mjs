@@ -4,8 +4,8 @@
 //   pnpm vo:tts tts-gadis    one voice
 //
 // Each clip is spoken at +0%, then +5% and +10% until it fits its scene: its speech
-// (to the end of the last word) must end within the scene's speech budget, which starts
-// `voOffset` into the scene and stops VO_TAIL before its end. Clips that still don't fit
+// (first word to last) must fit the scene's speech budget, which starts on the scene's
+// `voOffset`, where the first word lands, and stops VO_TAIL before its end. Clips that still don't fit
 // at +10% are kept, listed, and the script exits 1; scenes are never retimed here.
 // Writes public/vo/<source>/NN.{mp3,words.json,vtt} and src/vo/tts.json.
 import { spawn, spawnSync } from "node:child_process";
@@ -48,7 +48,7 @@ const makeClip = async (source, scene) => {
   for (const rate of TTS_RATES) {
     await speak(TTS_VOICES[source], rate, toSpoken(scene.vo), stem);
     const { words } = JSON.parse(readFileSync(`${root}${stem}.words.json`, "utf8"));
-    const speech = words.at(-1).end;
+    const speech = words.at(-1).end - words[0].start;
     entry = { file: `vo/${source}/${clip}.mp3`, rate, duration: measure(`${stem}.mp3`), speech, budget, words };
     if (speech <= budget) break;
   }

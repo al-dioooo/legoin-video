@@ -1,20 +1,16 @@
+import { useMemo } from "react";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { font } from "../fonts";
 import { progress } from "../motion";
 import { FPS, getScene, type SceneId } from "../timeline";
 import { color } from "../tokens";
 import type { VoSource } from "../vo/sources";
-import tts from "../vo/tts.json";
+import { TIMINGS } from "../vo/Voiceover";
 import { buildCues } from "./cues";
-
-/** Cues timed by the Ardi TTS. Every VO source uses them until the recording is measured. */
-const CUES = buildCues(Object.fromEntries(Object.entries(tts["tts-ardi"].clips).map(([clip, { words }]) => [clip, words])));
 
 /** Bottom and side margins: the 1080p title-safe area, about 5%. */
 const SAFE = { y: 54, x: 96 };
 const FADE = 4;
-
-let warned = false;
 
 /**
  * Burned-in subtitles: DM Sans 600 at 40 px, ink on a paper pill with a 2 px ink outline
@@ -22,16 +18,13 @@ let warned = false;
  */
 export const Subtitles: React.FC<{ source: VoSource }> = ({ source }) => {
   const frame = useCurrentFrame();
-  if (source === "recorded" && !warned) {
-    warned = true;
-    console.warn("VO_SOURCE=recorded: subtitles keep the Ardi TTS timings until the recording's own are measured");
-  }
+  const cues = useMemo(() => buildCues(TIMINGS[source]), [source]);
   const t = frame / FPS;
-  const at = CUES.findIndex((c) => t >= c.start && t < c.end);
-  const cue = CUES[at];
+  const at = cues.findIndex((c) => t >= c.start && t < c.end);
+  const cue = cues[at];
   if (!cue) return null;
-  const prev = CUES[at - 1];
-  const next = CUES[at + 1];
+  const prev = cues[at - 1];
+  const next = cues[at + 1];
   // Back-to-back cues swap in place; a cue after a gap fades in, one before a gap fades out.
   const fadeIn = prev && prev.end >= cue.start ? 1 : progress(frame, cue.start * FPS, FADE);
   const fadeOut = next && next.start <= cue.end ? 1 : 1 - progress(frame, cue.end * FPS - FADE, FADE);

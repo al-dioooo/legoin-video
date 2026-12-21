@@ -1,0 +1,108 @@
+{
+ "model": "whisper large-v3-turbo via stable-ts 2.19.1",
+ "text": "Kepingan yang belum meyakinkan ditandai perlu dicek. Tinggal pilih, perbaiki jenis atau warnanya, dan inventorimu ikut diperbarui.",
+ "words": [
+  {
+   "text": "Kepingan",
+   "start": 0.26,
+   "end": 0.8,
+   "probability": 0.609
+  },
+  {
+   "text": "yang",
+   "start": 0.8,
+   "end": 0.94,
+   "probability": 0.991
+  },
+  {
+   "text": "belum",
+   "start": 0.94,
+   "end": 1.18,
+   "probability": 0.99
+  },
+  {
+   "text": "meyakinkan",
+   "start": 1.18,
+   "end": 1.98,
+   "probability": 0.993
+  },
+  {
+   "text": "ditandai",
+   "start": 1.98,
+   "end": 2.84,
+   "probability": 0.883
+  },
+  {
+   "text": "perlu",
+   "start": 2.84,
+   "end": 3.16,
+   "probability": 0.989
+  },
+  {
+   "text": "dicek.",
+   "start": 3.16,
+   "end": 3.54,
+   "probability": 0.792
+  },
+  {
+   "text": "Tinggal",
+   "start": 3.92,
+   "end": 4.26,
+   "probability": 0.962
+  },
+  {
+   "text": "pilih,",
+   "start": 4.26,
+   "end": 4.68,
+   "probability": 0.979
+  },
+  {
+   "text": "perbaiki",
+   "start": 5.12,
+   "end": 5.56,
+   "probability": 0.681
+  },
+  {
+   "text": "jenis",
+   "start": 5.56,
+   "end": 6.04,
+   "probability": 0.998
+  },
+  {
+   "text": "atau",
+   "start": 6.04,
+   "end": 6.34,
+   "probability": 0.952
+  },
+  {
+   "text": "warnanya,",
+   "start": 6.34,
+   "end": 6.98,
+   "probability": 0.937
+  },
+  {
+   "text": "dan",
+   "start": 7.4,
+   "end": 7.54,
+   "probability": 0.711
+  },
+  {
+   "text": "inventorimu",
+   "start": 7.54,
+   "end": 8.38,
+   "probability": 0.875
+  },
+  {
+   "text": "ikut",
+   "start": 8.38,
+   "end": 8.82,
+   "probability": 0.996
+  },
+  {
+   "text": "diperbarui.",
+   "start": 8.82,
+   "end": 9.58,
+   "probability": 0.928
+  }
+ ]
+}
